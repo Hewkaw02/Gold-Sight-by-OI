@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "symbol": "GC",
-  "generatedAt": "2026-12-02T07:50:38.570Z",
+  "generatedAt": "2026-12-02T11:27:17.617Z",
   "asOfDate": "2026-12-02",
-  "underlyingPrice": 3632.63,
+  "underlyingPrice": 3656.68,
   "method": "black-76-horizon-oi",
   "assumptions": {
     "riskFreeRate": 0.04,
@@ -16,210 +16,209 @@
   "quality": {
     "snapshotCount": 30,
     "activeExpiryCount": 3,
-    "strikeCount": 1683,
-    "strikesWithOi": 1683,
+    "strikeCount": 1688,
+    "strikesWithOi": 1688,
     "strikesWithObservedVol": 0,
     "observedVolCoverage": 0,
     "fallbackVolatility": 0.24,
-    "latestOiDate": "2026-12-01",
+    "latestOiDate": "2026-12-02",
     "warnings": [
       "Predictive Greeks and composite pain use expiries within 90 calendar days; farther expiries remain available in the expiry inventory.",
-      "Some or most active expiries use fallback median volatility because all-expiry IV is unavailable.",
-      "Price reference is 1 days newer than the latest OI snapshot."
+      "Some or most active expiries use fallback median volatility because all-expiry IV is unavailable."
     ]
   },
   "maxPain": {
-    "compositeStrike": 3900,
-    "compositeValue": 1822761000,
+    "compositeStrike": 3885,
+    "compositeValue": 1859298500,
     "nearestExpiry": "2026-12-28",
     "nearestStrike": 3850,
     "byExpiry": [
       {
         "expiryDate": "2026-12-28",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 26,
         "strikeCount": 616,
-        "oiContracts": 157183,
+        "oiContracts": 163480,
         "observedVolCoverage": 0,
         "maxPainStrike": 3850,
-        "maxPainValue": 595452000,
-        "netGammaExposure": -180541441.57716912,
-        "netVannaExposure": 88635165.21229123
+        "maxPainValue": 601284000,
+        "netGammaExposure": -80437744.23164165,
+        "netVannaExposure": 114859383.49940042
       },
       {
         "expiryDate": "2027-01-26",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 55,
-        "strikeCount": 585,
-        "oiContracts": 162570,
+        "strikeCount": 588,
+        "oiContracts": 167279,
         "observedVolCoverage": 0,
         "maxPainStrike": 3900,
-        "maxPainValue": 948333500,
-        "netGammaExposure": -89932767.10490939,
-        "netVannaExposure": 104769654.8030864
+        "maxPainValue": 955126000,
+        "netGammaExposure": -64371997.756544285,
+        "netVannaExposure": 114363869.483086
       },
       {
         "expiryDate": "2027-02-23",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 83,
-        "strikeCount": 482,
-        "oiContracts": 68922,
+        "strikeCount": 484,
+        "oiContracts": 69063,
         "observedVolCoverage": 0,
         "maxPainStrike": 3980,
-        "maxPainValue": 262459000,
-        "netGammaExposure": -41328015.18017204,
-        "netVannaExposure": 64191082.85267735
+        "maxPainValue": 276322000,
+        "netGammaExposure": -29852808.89127581,
+        "netVannaExposure": 71077787.19814453
       },
       {
         "expiryDate": "2027-03-24",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 112,
         "strikeCount": 447,
-        "oiContracts": 83736,
+        "oiContracts": 84731,
         "observedVolCoverage": 0,
-        "maxPainStrike": 4060,
-        "maxPainValue": 247820500,
-        "netGammaExposure": -51126059.47721283,
-        "netVannaExposure": 94929429.264288
+        "maxPainStrike": 4050,
+        "maxPainValue": 251406000,
+        "netGammaExposure": -39730435.35212108,
+        "netVannaExposure": 105305140.96841286
       },
       {
         "expiryDate": "2027-04-27",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 146,
-        "strikeCount": 259,
-        "oiContracts": 11665,
+        "strikeCount": 263,
+        "oiContracts": 11712,
         "observedVolCoverage": 0,
-        "maxPainStrike": 4260,
-        "maxPainValue": 59947500,
-        "netGammaExposure": -32413140.495061353,
-        "netVannaExposure": 7443507.093843663
+        "maxPainStrike": 4250,
+        "maxPainValue": 60478500,
+        "netGammaExposure": -31628341.911934555,
+        "netVannaExposure": 8677562.537203014
       },
       {
         "expiryDate": "2027-05-25",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 174,
-        "strikeCount": 327,
-        "oiContracts": 52397,
+        "strikeCount": 328,
+        "oiContracts": 53318,
         "observedVolCoverage": 0,
-        "maxPainStrike": 4110,
-        "maxPainValue": 335428000,
-        "netGammaExposure": -48569318.09179058,
-        "netVannaExposure": 41741235.53413548
+        "maxPainStrike": 4100,
+        "maxPainValue": 343336000,
+        "netGammaExposure": -47863493.18583513,
+        "netVannaExposure": 46798785.27970388
       },
       {
         "expiryDate": "2027-06-24",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 204,
-        "strikeCount": 152,
-        "oiContracts": 14023,
+        "strikeCount": 156,
+        "oiContracts": 14234,
         "observedVolCoverage": 0,
         "maxPainStrike": 4085,
-        "maxPainValue": 4219500,
-        "netGammaExposure": 23208636.876590382,
-        "netVannaExposure": 35603176.07111109
+        "maxPainValue": 4302000,
+        "netGammaExposure": 25485629.438432217,
+        "netVannaExposure": 37687643.18839966
       },
       {
         "expiryDate": "2027-07-27",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 237,
         "strikeCount": 77,
-        "oiContracts": 4017,
+        "oiContracts": 4062,
         "observedVolCoverage": 0,
         "maxPainStrike": 4065,
-        "maxPainValue": 8785500,
-        "netGammaExposure": -4872722.215306666,
-        "netVannaExposure": 3754858.705520067
+        "maxPainValue": 8906500,
+        "netGammaExposure": -4584781.345344416,
+        "netVannaExposure": 4222145.481907107
       },
       {
         "expiryDate": "2027-08-26",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 267,
-        "strikeCount": 47,
-        "oiContracts": 2633,
+        "strikeCount": 49,
+        "oiContracts": 3168,
         "observedVolCoverage": 0,
-        "maxPainStrike": 4100,
-        "maxPainValue": 8138500,
-        "netGammaExposure": 906037.4892807027,
-        "netVannaExposure": 4521610.415676737
+        "maxPainStrike": 3900,
+        "maxPainValue": 9860500,
+        "netGammaExposure": 2405798.9014918148,
+        "netVannaExposure": 6114188.4636405455
       },
       {
         "expiryDate": "2027-09-27",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 299,
-        "strikeCount": 18,
-        "oiContracts": 500,
+        "strikeCount": 21,
+        "oiContracts": 582,
         "observedVolCoverage": 0,
-        "maxPainStrike": 4375,
-        "maxPainValue": 504000,
-        "netGammaExposure": -1178775.4620189404,
-        "netVannaExposure": 83597.76006089042
+        "maxPainStrike": 4300,
+        "maxPainValue": 545500,
+        "netGammaExposure": -1210648.7440204166,
+        "netVannaExposure": 321235.21313190897
       },
       {
         "expiryDate": "2027-10-26",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 328,
-        "strikeCount": 12,
-        "oiContracts": 977,
+        "strikeCount": 14,
+        "oiContracts": 979,
         "observedVolCoverage": 0,
         "maxPainStrike": 4350,
         "maxPainValue": 880000,
-        "netGammaExposure": -912798.4903844751,
-        "netVannaExposure": 620966.3658517359
+        "netGammaExposure": -903788.6513341912,
+        "netVannaExposure": 690468.4437981953
       },
       {
         "expiryDate": "2027-11-23",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 356,
-        "strikeCount": 53,
-        "oiContracts": 16830,
+        "strikeCount": 56,
+        "oiContracts": 16883,
         "observedVolCoverage": 0,
         "maxPainStrike": 3500,
         "maxPainValue": 187739500,
-        "netGammaExposure": 38476370.42736792,
-        "netVannaExposure": 13317216.056677809
+        "netGammaExposure": 38979451.29838061,
+        "netVannaExposure": 12667028.857394908
       },
       {
         "expiryDate": "2027-12-28",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 391,
         "strikeCount": 5,
         "oiContracts": 8,
         "observedVolCoverage": 0,
         "maxPainStrike": 5000,
         "maxPainValue": 50000,
-        "netGammaExposure": -20815.93002097718,
-        "netVannaExposure": -1655.6905277461224
+        "netGammaExposure": -20851.527020562233,
+        "netVannaExposure": -1118.051444656484
       },
       {
         "expiryDate": "2028-01-26",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 420,
         "strikeCount": 3,
         "oiContracts": 16,
         "observedVolCoverage": 0,
         "maxPainStrike": 4400,
         "maxPainValue": 0,
-        "netGammaExposure": -30824.86399855457,
-        "netVannaExposure": -27561.920052426474
+        "netGammaExposure": -31479.721979831076,
+        "netVannaExposure": -27243.567862287186
       },
       {
         "expiryDate": "2028-02-24",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 449,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -239,8 +238,8 @@
         "observedVolCoverage": 0,
         "maxPainStrike": 4400,
         "maxPainValue": 0,
-        "netGammaExposure": -6534.713200724809,
-        "netVannaExposure": 1632.4526284608364
+        "netGammaExposure": -6495.934029220063,
+        "netVannaExposure": 2094.263553406563
       },
       {
         "expiryDate": "2028-04-25",
@@ -252,39 +251,39 @@
         "observedVolCoverage": 0,
         "maxPainStrike": 4500,
         "maxPainValue": 0,
-        "netGammaExposure": -20549.990392989028,
-        "netVannaExposure": 4349.289473717348
+        "netGammaExposure": -20450.264785170075,
+        "netVannaExposure": 5792.092276992116
       },
       {
         "expiryDate": "2028-05-25",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 540,
         "strikeCount": 3,
-        "oiContracts": 76,
+        "oiContracts": 80,
         "observedVolCoverage": 0,
         "maxPainStrike": 2800,
         "maxPainValue": 0,
-        "netGammaExposure": 31727.11619511583,
-        "netVannaExposure": 222040.10030062948
+        "netGammaExposure": 25170.13260207994,
+        "netVannaExposure": 237970.61922260877
       },
       {
         "expiryDate": "2028-06-27",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 573,
         "strikeCount": 1,
         "oiContracts": 1,
         "observedVolCoverage": 0,
         "maxPainStrike": 6500,
         "maxPainValue": 0,
-        "netGammaExposure": 920.7998893361234,
-        "netVannaExposure": 2405.8096587130944
+        "netGammaExposure": 963.6822966004203,
+        "netVannaExposure": 2491.3540349052014
       },
       {
         "expiryDate": "2028-07-26",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 602,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -296,8 +295,8 @@
       },
       {
         "expiryDate": "2028-08-28",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 635,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -309,8 +308,8 @@
       },
       {
         "expiryDate": "2028-09-26",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 664,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -322,21 +321,21 @@
       },
       {
         "expiryDate": "2028-11-27",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 726,
         "strikeCount": 8,
         "oiContracts": 4835,
         "observedVolCoverage": 0,
         "maxPainStrike": 3720,
         "maxPainValue": 0,
-        "netGammaExposure": 599518.6253967963,
-        "netVannaExposure": 10828994.64733805
+        "netGammaExposure": 751805.4941275838,
+        "netVannaExposure": 11204827.15092171
       },
       {
         "expiryDate": "2029-05-24",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 904,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -348,8 +347,8 @@
       },
       {
         "expiryDate": "2029-11-27",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 1091,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -361,8 +360,8 @@
       },
       {
         "expiryDate": "2030-05-28",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 1273,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -374,8 +373,8 @@
       },
       {
         "expiryDate": "2030-11-25",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 1454,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -387,8 +386,8 @@
       },
       {
         "expiryDate": "2031-05-27",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 1637,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -400,8 +399,8 @@
       },
       {
         "expiryDate": "2031-11-24",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 1818,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -413,8 +412,8 @@
       },
       {
         "expiryDate": "2032-05-25",
-        "tradeDate": "2026-12-01",
-        "futurePrice": 3679.43,
+        "tradeDate": "2026-12-02",
+        "futurePrice": 3656.68,
         "daysToExpiry": 2001,
         "strikeCount": 0,
         "oiContracts": 0,
@@ -427,37 +426,37 @@
     ]
   },
   "gamma": {
-    "callExposure": 1057513498.9519674,
-    "putExposure": -1369315722.8142223,
-    "netExposure": -311802223.862255,
-    "flipStrike": 3741.722151528985,
-    "regime": "negative"
+    "callExposure": 1217255471.6238053,
+    "putExposure": -1391918022.5032644,
+    "netExposure": -174662550.87945914,
+    "flipStrike": 3711.141486841982,
+    "regime": "neutral"
   },
   "vanna": {
-    "callExposure": 304928564.6230792,
-    "putExposure": -47332661.75502402,
-    "netExposure": 257595902.86805516
+    "callExposure": 331575185.71963274,
+    "putExposure": -31274145.539002102,
+    "netExposure": 300301040.1806306
   },
   "delta": {
-    "callExposure": 8124170724.655206,
-    "putExposure": -24228582450.85199,
-    "netExposure": -16104411726.196785
+    "callExposure": 9405960024.451412,
+    "putExposure": -23531236898.43905,
+    "netExposure": -14125276873.987637
   },
   "scenario": {
-    "targetPrice": 3824.1057875976444,
-    "bias": 0.7831319897056442,
-    "weight": 0.2139758387646773,
-    "score": 0.7831319897056442,
+    "targetPrice": 3828.086452429689,
+    "bias": 0.7224163019375176,
+    "weight": 0.2066899562325021,
+    "score": 0.7224163019375176,
     "label": "Upside options pressure",
     "caveat": "Options-aware scenario guide, not a guaranteed price target; direction uses a signed OI heuristic and fallback IV where noted."
   },
   "levels": [
     {
       "strike": 3900,
-      "callOi": 9094,
-      "putOi": 3059,
-      "totalOi": 12153,
-      "distancePct": 0.0736023211832749,
+      "callOi": 9135,
+      "putOi": 2786,
+      "totalOi": 11921,
+      "distancePct": 0.06654123412494399,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -466,17 +465,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 46.38393812227434,
-      "deltaExposure": -216682293.1567184,
-      "gammaExposure": 74897405.04750128,
-      "vannaExposure": 23118509.594232153
+      "daysToExpiry": 45.47026256186562,
+      "deltaExposure": -45962027.15173516,
+      "gammaExposure": 85069162.92935945,
+      "vannaExposure": 23952284.010003224
     },
     {
-      "strike": 5000,
-      "callOi": 11863,
-      "putOi": 178,
-      "totalOi": 12041,
-      "distancePct": 0.37641323228624984,
+      "strike": 4000,
+      "callOi": 9043,
+      "putOi": 2817,
+      "totalOi": 11860,
+      "distancePct": 0.0938884452563528,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -485,55 +484,17 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 51.66788472718213,
-      "deltaExposure": -60396300.184891105,
-      "gammaExposure": 1036375.942910397,
-      "vannaExposure": 1405531.2471404823
+      "daysToExpiry": 43.95674536256324,
+      "deltaExposure": -417350142.0262915,
+      "gammaExposure": 59254413.24036023,
+      "vannaExposure": 22946674.5960872
     },
     {
       "strike": 3500,
       "callOi": 659,
-      "putOi": 11036,
-      "totalOi": 11695,
-      "distancePct": -0.03651073739962509,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 48.20153911928175,
-      "deltaExposure": -1080791058.9832602,
-      "gammaExposure": -157914402.28416806,
-      "vannaExposure": 22082570.22523932
-    },
-    {
-      "strike": 4000,
-      "callOi": 8742,
-      "putOi": 2822,
-      "totalOi": 11564,
-      "distancePct": 0.10113058582899989,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 44.21748529920443,
-      "deltaExposure": -497250635.967617,
-      "gammaExposure": 50505847.33993592,
-      "vannaExposure": 20962015.87349336
-    },
-    {
-      "strike": 4500,
-      "callOi": 9663,
-      "putOi": 517,
-      "totalOi": 10180,
-      "distancePct": 0.23877190905762488,
+      "putOi": 11179,
+      "totalOi": 11838,
+      "distancePct": -0.042847610400691294,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -542,17 +503,55 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 48.051178781925344,
-      "deltaExposure": -144401430.9526442,
-      "gammaExposure": 9059894.403731912,
-      "vannaExposure": 8282912.382498013
+      "daysToExpiry": 47.730190910626796,
+      "deltaExposure": -982554975.4212759,
+      "gammaExposure": -154677782.554363,
+      "vannaExposure": 25898666.037611175
+    },
+    {
+      "strike": 5000,
+      "callOi": 11659,
+      "putOi": 178,
+      "totalOi": 11837,
+      "distancePct": 0.36736055657044103,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 51.618991298470895,
+      "deltaExposure": -60051040.37229283,
+      "gammaExposure": 1228663.9233331904,
+      "vannaExposure": 1632418.2068066983
     },
     {
       "strike": 3800,
-      "callOi": 6023,
-      "putOi": 3999,
-      "totalOi": 10022,
-      "distancePct": 0.046074056537549896,
+      "callOi": 6424,
+      "putOi": 4006,
+      "totalOi": 10430,
+      "distancePct": 0.039194022993535166,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24000000000000002,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 37.86970278044104,
+      "deltaExposure": -275226630.6382798,
+      "gammaExposure": 46235038.76510385,
+      "vannaExposure": 7814238.6496611
+    },
+    {
+      "strike": 4500,
+      "callOi": 9751,
+      "putOi": 515,
+      "totalOi": 10266,
+      "distancePct": 0.2306245009133969,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -561,17 +560,36 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 38.04669726601477,
-      "deltaExposure": -427863698.0205448,
-      "gammaExposure": 36386715.93619656,
-      "vannaExposure": 7141395.60257234
+      "daysToExpiry": 47.858075199688294,
+      "deltaExposure": -137552941.8132295,
+      "gammaExposure": 10493721.95691729,
+      "vannaExposure": 9302585.130895853
     },
     {
       "strike": 3600,
-      "callOi": 4490,
-      "putOi": 5302,
-      "totalOi": 9792,
-      "distancePct": -0.008982472753900097,
+      "callOi": 4481,
+      "putOi": 5295,
+      "totalOi": 9776,
+      "distancePct": -0.015500399269282475,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24000000000000002,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 52.642900981996725,
+      "deltaExposure": 169659294.23360965,
+      "gammaExposure": -15561099.27129842,
+      "vannaExposure": 794514.5290475781
+    },
+    {
+      "strike": 4100,
+      "callOi": 4953,
+      "putOi": 3981,
+      "totalOi": 8934,
+      "distancePct": 0.12123565638776163,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -580,17 +598,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 52.693627450980394,
-      "deltaExposure": 63492989.55191445,
-      "gammaExposure": -15603270.210772853,
-      "vannaExposure": 364040.7667073342
+      "daysToExpiry": 50.540295500335795,
+      "deltaExposure": -1116235996.6893606,
+      "gammaExposure": 3235787.517654186,
+      "vannaExposure": 1558340.07342344
     },
     {
-      "strike": 4100,
-      "callOi": 4954,
-      "putOi": 3981,
-      "totalOi": 8935,
-      "distancePct": 0.1286588504747249,
+      "strike": 3700,
+      "callOi": 1973,
+      "putOi": 5108,
+      "totalOi": 7081,
+      "distancePct": 0.011846811862126347,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -599,17 +617,17 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 50.54079462786793,
-      "deltaExposure": -1146717926.9830134,
-      "gammaExposure": 2392057.532864535,
-      "vannaExposure": 1217384.1417049058
+      "daysToExpiry": 42.67095043073012,
+      "deltaExposure": -686511882.6931845,
+      "gammaExposure": -62484129.20167614,
+      "vannaExposure": -3779296.7811409463
     },
     {
       "strike": 4600,
-      "callOi": 6715,
-      "putOi": 321,
-      "totalOi": 7036,
-      "distancePct": 0.26630017370334985,
+      "callOi": 6717,
+      "putOi": 298,
+      "totalOi": 7015,
+      "distancePct": 0.25797171204480573,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -618,36 +636,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 48.36810687890847,
-      "deltaExposure": -99941037.37774085,
-      "gammaExposure": 3836028.7548948275,
-      "vannaExposure": 3856431.3016334265
-    },
-    {
-      "strike": 3700,
-      "callOi": 1804,
-      "putOi": 5087,
-      "totalOi": 6891,
-      "distancePct": 0.0185457918918249,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 42.378754897692644,
-      "deltaExposure": -790643375.4850312,
-      "gammaExposure": -63324101.353712775,
-      "vannaExposure": -5586781.236399712
+      "daysToExpiry": 48.4392017106201,
+      "deltaExposure": -89223190.63571286,
+      "gammaExposure": 4507086.46268331,
+      "vannaExposure": 4406297.237614172
     },
     {
       "strike": 4800,
       "callOi": 6562,
       "putOi": 316,
       "totalOi": 6878,
-      "distancePct": 0.32135670299479985,
+      "distancePct": 0.31266613430762336,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -656,36 +655,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 48.14902587961617,
-      "deltaExposure": -108559383.53202541,
-      "gammaExposure": 1372565.4103216026,
-      "vannaExposure": 1626924.7854929282
+      "daysToExpiry": 48.153242221576036,
+      "deltaExposure": -108195366.60697378,
+      "gammaExposure": 1621979.3997594235,
+      "vannaExposure": 1877695.4790762425
     },
     {
       "strike": 4400,
-      "callOi": 5757,
+      "callOi": 5695,
       "putOi": 1012,
-      "totalOi": 6769,
-      "distancePct": 0.21124364441189988,
+      "totalOi": 6707,
+      "distancePct": 0.20327728978198809,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24,
+      "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 46.421923474663906,
-      "deltaExposure": -322421238.7195327,
-      "gammaExposure": 7212893.657715088,
-      "vannaExposure": 5916268.696033001
+      "daysToExpiry": 46.67556284478903,
+      "deltaExposure": -317392952.0939375,
+      "gammaExposure": 8291479.840824463,
+      "vannaExposure": 6570549.917969354
     },
     {
       "strike": 4200,
-      "callOi": 4788,
+      "callOi": 4857,
       "putOi": 1748,
-      "totalOi": 6536,
-      "distancePct": 0.1561871151204499,
+      "totalOi": 6605,
+      "distancePct": 0.14858286751917044,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -694,74 +693,17 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 46.51468788249694,
-      "deltaExposure": -514360952.7549231,
-      "gammaExposure": 10120644.358234122,
-      "vannaExposure": 6259929.497860302
-    },
-    {
-      "strike": 5200,
-      "callOi": 5946,
-      "putOi": 0,
-      "totalOi": 5946,
-      "distancePct": 0.43146976157769984,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 58.09434914228053,
-      "deltaExposure": 713143.297738326,
-      "gammaExposure": 220949.53039715195,
-      "vannaExposure": 335919.2008422626
-    },
-    {
-      "strike": 4300,
-      "callOi": 4941,
-      "putOi": 673,
-      "totalOi": 5614,
-      "distancePct": 0.18371537976617489,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24000000000000002,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 48.737976487353045,
-      "deltaExposure": -176286728.96331188,
-      "gammaExposure": 10097051.072913524,
-      "vannaExposure": 7301900.573531387
+      "daysToExpiry": 46.66479939439818,
+      "deltaExposure": -498068974.792588,
+      "gammaExposure": 12201703.128838392,
+      "vannaExposure": 7212657.648272662
     },
     {
       "strike": 3950,
-      "callOi": 2946,
-      "putOi": 2347,
-      "totalOi": 5293,
-      "distancePct": 0.08736645350613739,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24000000000000002,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 42.238239183827694,
-      "deltaExposure": -554373860.7367469,
-      "gammaExposure": 5713207.352339352,
-      "vannaExposure": 2003390.7021358125
-    },
-    {
-      "strike": 3750,
-      "callOi": 3595,
-      "putOi": 1678,
-      "totalOi": 5273,
-      "distancePct": 0.0323099242146874,
+      "callOi": 3817,
+      "putOi": 2346,
+      "totalOi": 6163,
+      "distancePct": 0.0802148396906484,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -770,74 +712,55 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 56.10904608382325,
-      "deltaExposure": 106487280.2183966,
-      "gammaExposure": 29296319.289219517,
-      "vannaExposure": 4412958.860036841
+      "daysToExpiry": 39.93233814700633,
+      "deltaExposure": -481338553.1534684,
+      "gammaExposure": 16791444.786462434,
+      "vannaExposure": 5499809.744298163
     },
     {
-      "strike": 4700,
-      "callOi": 4744,
-      "putOi": 441,
-      "totalOi": 5185,
-      "distancePct": 0.29382843834907485,
+      "strike": 5200,
+      "callOi": 5947,
+      "putOi": 0,
+      "totalOi": 5947,
+      "distancePct": 0.42205497883325865,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24000000000000002,
+      "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 56.751205400192866,
-      "deltaExposure": -146297611.8059907,
-      "gammaExposure": 2163178.311846251,
-      "vannaExposure": 2377433.0952169793
+      "daysToExpiry": 58.098537077518074,
+      "deltaExposure": 880123.2450115348,
+      "gammaExposure": 269498.8128829268,
+      "vannaExposure": 402288.81308144203
     },
     {
-      "strike": 4250,
-      "callOi": 4319,
-      "putOi": 864,
-      "totalOi": 5183,
-      "distancePct": 0.1699512474433124,
+      "strike": 4300,
+      "callOi": 4899,
+      "putOi": 673,
+      "totalOi": 5572,
+      "distancePct": 0.17593007865057927,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.23999999999999996,
+      "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 49.24850472699209,
-      "deltaExposure": -232906933.5093587,
-      "gammaExposure": 11646328.882196369,
-      "vannaExposure": 7823040.3732398525
-    },
-    {
-      "strike": 4050,
-      "callOi": 2153,
-      "putOi": 2824,
-      "totalOi": 4977,
-      "distancePct": 0.11489471815186239,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 51.66767128792445,
-      "deltaExposure": -802370573.4734316,
-      "gammaExposure": -6143969.097125405,
-      "vannaExposure": -2909216.224119261
+      "daysToExpiry": 49.2270279971285,
+      "deltaExposure": -166818083.15518832,
+      "gammaExposure": 11641851.11491149,
+      "vannaExposure": 8096279.414523369
     },
     {
       "strike": 3850,
-      "callOi": 1656,
-      "putOi": 3246,
-      "totalOi": 4902,
-      "distancePct": 0.059838188860412395,
+      "callOi": 2147,
+      "putOi": 3247,
+      "totalOi": 5394,
+      "distancePct": 0.05286762855923958,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -846,17 +769,112 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 47.98184414524684,
-      "deltaExposure": -727794189.9841535,
-      "gammaExposure": -21963617.608549148,
-      "vannaExposure": -5639447.54062347
+      "daysToExpiry": 46.525213199851684,
+      "deltaExposure": -644261827.9253094,
+      "gammaExposure": -15559114.793346168,
+      "vannaExposure": -3597856.0607523946
+    },
+    {
+      "strike": 3750,
+      "callOi": 3700,
+      "putOi": 1675,
+      "totalOi": 5375,
+      "distancePct": 0.025520417427830757,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 55.672558139534885,
+      "deltaExposure": 177545891.85490322,
+      "gammaExposure": 32494283.864745304,
+      "vannaExposure": 3978667.5731944805
+    },
+    {
+      "strike": 4700,
+      "callOi": 4913,
+      "putOi": 441,
+      "totalOi": 5354,
+      "distancePct": 0.28531892317621455,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24000000000000002,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 56.68509525588345,
+      "deltaExposure": -144916610.74254164,
+      "gammaExposure": 2577005.2714517172,
+      "vannaExposure": 2760506.5861894707
+    },
+    {
+      "strike": 4250,
+      "callOi": 4410,
+      "putOi": 864,
+      "totalOi": 5274,
+      "distancePct": 0.16225647308487487,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 48.913348502085704,
+      "deltaExposure": -221541130.02359045,
+      "gammaExposure": 13448896.777720401,
+      "vannaExposure": 8661203.520220803
+    },
+    {
+      "strike": 4050,
+      "callOi": 2446,
+      "putOi": 2824,
+      "totalOi": 5270,
+      "distancePct": 0.10756205082205722,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 50.251612903225805,
+      "deltaExposure": -774050442.3953382,
+      "gammaExposure": -4575470.696332545,
+      "vannaExposure": -2065266.6957911388
+    },
+    {
+      "strike": 4750,
+      "callOi": 5040,
+      "putOi": 84,
+      "totalOi": 5124,
+      "distancePct": 0.29899252874191895,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 50.09992193598751,
+      "deltaExposure": -25100879.606141023,
+      "gammaExposure": 1549681.5283902725,
+      "vannaExposure": 1720344.489052011
     },
     {
       "strike": 5500,
       "callOi": 4442,
       "putOi": 0,
       "totalOi": 4442,
-      "distancePct": 0.5140545555148749,
+      "distancePct": 0.5040966122274851,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -865,17 +883,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 50.54052228725799,
-      "deltaExposure": 64113.83065424793,
-      "gammaExposure": 21960.0432436426,
-      "vannaExposure": 38535.94865887097
+      "daysToExpiry": 50.533993696533095,
+      "deltaExposure": 80799.67186269711,
+      "gammaExposure": 27356.910047213554,
+      "vannaExposure": 47252.213531238434
     },
     {
       "strike": 3100,
-      "callOi": 3,
-      "putOi": 4169,
-      "totalOi": 4172,
-      "distancePct": -0.1466237959825251,
+      "callOi": 18,
+      "putOi": 4242,
+      "totalOi": 4260,
+      "distancePct": -0.15223645492632656,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -884,17 +902,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 41.106184084372,
-      "deltaExposure": -34957447.21580133,
-      "gammaExposure": -8941024.110340964,
-      "vannaExposure": 5756500.038793181
+      "daysToExpiry": 40.93004694835681,
+      "deltaExposure": -24564841.928433735,
+      "gammaExposure": -7811333.445226676,
+      "vannaExposure": 5241651.360716744
     },
     {
       "strike": 3450,
-      "callOi": 472,
-      "putOi": 3604,
-      "totalOi": 4076,
-      "distancePct": -0.05027486972248759,
+      "callOi": 471,
+      "putOi": 3573,
+      "totalOi": 4044,
+      "distancePct": -0.056521215966395706,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -903,36 +921,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 44.815505397448476,
-      "deltaExposure": -188505791.52341112,
-      "gammaExposure": -42872346.81833723,
-      "vannaExposure": 8560169.790930895
+      "daysToExpiry": 45.09347181008902,
+      "deltaExposure": -151734211.65402302,
+      "gammaExposure": -40073738.33162124,
+      "vannaExposure": 9091781.25643486
     },
     {
       "strike": 2800,
       "callOi": 120,
-      "putOi": 3832,
-      "totalOi": 3952,
-      "distancePct": -0.22920858991970008,
+      "putOi": 3831,
+      "totalOi": 3951,
+      "distancePct": -0.23427808832055302,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24,
+      "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 30.03491902834008,
-      "deltaExposure": 42679119.79247676,
-      "gammaExposure": -128977.60184838064,
-      "vannaExposure": 137052.30912992306
+      "daysToExpiry": 30.03568716780562,
+      "deltaExposure": 43077334.28001101,
+      "gammaExposure": -107561.86383331935,
+      "vannaExposure": 117185.3895255136
     },
     {
-      "strike": 4750,
-      "callOi": 3793,
-      "putOi": 86,
-      "totalOi": 3879,
-      "distancePct": 0.30759257067193735,
+      "strike": 6000,
+      "callOi": 3938,
+      "putOi": 6,
+      "totalOi": 3944,
+      "distancePct": 0.6408326678845292,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -941,55 +959,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 48.51224542407837,
-      "deltaExposure": -27668082.975691237,
-      "gammaExposure": 932739.6692516524,
-      "vannaExposure": 1061997.0815364972
+      "daysToExpiry": 49.00278904665314,
+      "deltaExposure": -2187218.3374174153,
+      "gammaExposure": 227.94260204701533,
+      "vannaExposure": 476.1605141169956
     },
     {
       "strike": 3000,
       "callOi": 24,
-      "putOi": 3839,
-      "totalOi": 3863,
-      "distancePct": -0.1741520606282501,
+      "putOi": 3867,
+      "totalOi": 3891,
+      "distancePct": -0.1795836660577354,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.23999999999999996,
+      "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 39.06342221071706,
-      "deltaExposure": -4503289.003679886,
-      "gammaExposure": -3282018.491203568,
-      "vannaExposure": 2553926.8939914065
+      "daysToExpiry": 39.19300950912362,
+      "deltaExposure": -2635381.3185883686,
+      "gammaExposure": -2850273.2857615263,
+      "vannaExposure": 2295212.924498009
     },
     {
       "strike": 3400,
       "callOi": 295,
-      "putOi": 3466,
-      "totalOi": 3761,
-      "distancePct": -0.0640390020453501,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 39.04280776389258,
-      "deltaExposure": -130318681.11907691,
-      "gammaExposure": -38455498.26895264,
-      "vannaExposure": 10101269.64351006
-    },
-    {
-      "strike": 4275,
-      "callOi": 3200,
-      "putOi": 173,
-      "totalOi": 3373,
-      "distancePct": 0.17683331360474364,
+      "putOi": 3559,
+      "totalOi": 3854,
+      "distancePct": -0.07019482153210012,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -998,17 +997,55 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 76.79632374740586,
-      "deltaExposure": 31209967.34512259,
-      "gammaExposure": 14460266.60666272,
-      "vannaExposure": 10199944.43423538
+      "daysToExpiry": 39.08925791385573,
+      "deltaExposure": -107568723.63865662,
+      "gammaExposure": -36361662.19739228,
+      "vannaExposure": 10543233.400403084
     },
     {
-      "strike": 6000,
-      "callOi": 3343,
-      "putOi": 6,
-      "totalOi": 3349,
-      "distancePct": 0.6516958787434999,
+      "strike": 5750,
+      "callOi": 3511,
+      "putOi": 0,
+      "totalOi": 3511,
+      "distancePct": 0.5724646400560072,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 52.843349473084594,
+      "deltaExposure": 934.8097371112137,
+      "gammaExposure": 492.25054731581383,
+      "vannaExposure": 937.4693328701371
+    },
+    {
+      "strike": 4275,
+      "callOi": 3252,
+      "putOi": 184,
+      "totalOi": 3436,
+      "distancePct": 0.16909327586772707,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 76.05908032596042,
+      "deltaExposure": 38579061.01517123,
+      "gammaExposure": 15875062.131860843,
+      "vannaExposure": 10759689.381562363
+    },
+    {
+      "strike": 6500,
+      "callOi": 3083,
+      "putOi": 0,
+      "totalOi": 3083,
+      "distancePct": 0.7775687235415734,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1017,36 +1054,17 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 47.93729471484025,
-      "deltaExposure": -2172974.0708139343,
-      "gammaExposure": 166.9240596582004,
-      "vannaExposure": 353.359162382757
+      "daysToExpiry": 49.896853713915014,
+      "deltaExposure": 94.02932768129916,
+      "gammaExposure": 42.338829439697506,
+      "vannaExposure": 102.63456716053368
     },
     {
       "strike": 3300,
       "callOi": 39,
-      "putOi": 3177,
-      "totalOi": 3216,
-      "distancePct": -0.0915672666910751,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 47.00373134328358,
-      "deltaExposure": -116330430.98731628,
-      "gammaExposure": -24409973.492835946,
-      "vannaExposure": 9375794.709609285
-    },
-    {
-      "strike": 6500,
-      "callOi": 3070,
-      "putOi": 0,
-      "totalOi": 3070,
-      "distancePct": 0.7893372019721249,
+      "putOi": 2981,
+      "totalOi": 3020,
+      "distancePct": -0.09754203266350893,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1055,17 +1073,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 49.75667752442997,
-      "deltaExposure": 68.09491441159632,
-      "gammaExposure": 30.986812176828217,
-      "vannaExposure": 75.96793708203901
+      "daysToExpiry": 48.50033112582781,
+      "deltaExposure": -98045893.91772833,
+      "gammaExposure": -20890593.15676846,
+      "vannaExposure": 8581106.737086505
     },
     {
       "strike": 5350,
       "callOi": 2933,
       "putOi": 0,
       "totalOi": 2933,
-      "distancePct": 0.47276215854628734,
+      "distancePct": 0.46307579553037187,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1075,35 +1093,16 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 30.854074326628027,
-      "deltaExposure": 8014.316943716056,
-      "gammaExposure": 2978.6868771158374,
-      "vannaExposure": 4872.929572189843
-    },
-    {
-      "strike": 4450,
-      "callOi": 2165,
-      "putOi": 703,
-      "totalOi": 2868,
-      "distancePct": 0.22500777673476238,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 48.4571129707113,
-      "deltaExposure": -238462344.8921575,
-      "gammaExposure": 2463357.628078514,
-      "vannaExposure": 2139074.000268866
+      "deltaExposure": 10302.930959353786,
+      "gammaExposure": 3807.2401893380375,
+      "vannaExposure": 6122.839108480186
     },
     {
       "strike": 4550,
-      "callOi": 2681,
+      "callOi": 2679,
       "putOi": 118,
-      "totalOi": 2799,
-      "distancePct": 0.25253604138048735,
+      "totalOi": 2797,
+      "distancePct": 0.24429810647910133,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1112,17 +1111,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 52.16898892461593,
-      "deltaExposure": -31425967.65689917,
-      "gammaExposure": 2355513.457054057,
-      "vannaExposure": 2266769.4595992505
+      "daysToExpiry": 52.18770110833035,
+      "deltaExposure": -29813937.97171768,
+      "gammaExposure": 2705440.511357636,
+      "vannaExposure": 2528592.9705944224
     },
     {
       "strike": 3550,
-      "callOi": 297,
-      "putOi": 2386,
-      "totalOi": 2683,
-      "distancePct": -0.022746605076762596,
+      "callOi": 298,
+      "putOi": 2387,
+      "totalOi": 2685,
+      "distancePct": -0.029174004834986885,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1131,17 +1130,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 44.80357808423407,
-      "deltaExposure": -250245577.42606556,
-      "gammaExposure": -37016726.55982896,
-      "vannaExposure": 3070717.637127411
+      "daysToExpiry": 44.82122905027933,
+      "deltaExposure": -221347004.75587004,
+      "gammaExposure": -35913439.256353796,
+      "vannaExposure": 3963963.85540806
     },
     {
       "strike": 4775,
       "callOi": 2650,
       "putOi": 15,
       "totalOi": 2665,
-      "distancePct": 0.3144746368333686,
+      "distancePct": 0.30582933152477115,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1151,16 +1150,16 @@
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 81.01613508442777,
-      "deltaExposure": 3613537.363588026,
-      "gammaExposure": 2103329.4225018993,
-      "vannaExposure": 2453630.3132549194
+      "deltaExposure": 5139293.958835183,
+      "gammaExposure": 2419155.465691408,
+      "vannaExposure": 2755530.235459714
     },
     {
-      "strike": 3650,
-      "callOi": 791,
-      "putOi": 1810,
-      "totalOi": 2601,
-      "distancePct": 0.004781659568962402,
+      "strike": 4450,
+      "callOi": 1956,
+      "putOi": 703,
+      "totalOi": 2659,
+      "distancePct": 0.2169508953476925,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1169,17 +1168,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 57.489042675893884,
-      "deltaExposure": -186721359.10765296,
-      "gammaExposure": -16122975.020583477,
-      "vannaExposure": -611074.6592159034
+      "daysToExpiry": 47.918390372320424,
+      "deltaExposure": -238966373.615607,
+      "gammaExposure": 2417561.1152860327,
+      "vannaExposure": 2034358.1126341426
+    },
+    {
+      "strike": 3650,
+      "callOi": 801,
+      "putOi": 1852,
+      "totalOi": 2653,
+      "distancePct": -0.0018267937035780645,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24000000000000002,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 57.2107048624199,
+      "deltaExposure": -165087939.78700173,
+      "gammaExposure": -16688267.745046185,
+      "vannaExposure": -173832.68707578554
     },
     {
       "strike": 4425,
       "callOi": 2455,
       "putOi": 120,
       "totalOi": 2575,
-      "distancePct": 0.21812571057333113,
+      "distancePct": 0.2101140925648403,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1189,16 +1207,35 @@
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 32.14640776699029,
-      "deltaExposure": -38793482.95220771,
-      "gammaExposure": 1308816.9766125584,
-      "vannaExposure": 1095889.2176141154
+      "deltaExposure": -38003496.58214464,
+      "gammaExposure": 1604418.428978199,
+      "vannaExposure": 1298743.316090463
     },
     {
       "strike": 4150,
-      "callOi": 1752,
+      "callOi": 1760,
       "putOi": 805,
-      "totalOi": 2557,
-      "distancePct": 0.1424229827975874,
+      "totalOi": 2565,
+      "distancePct": 0.13490926195346603,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 46.87056530214425,
+      "deltaExposure": -223287176.1628393,
+      "gammaExposure": 5588169.767329348,
+      "vannaExposure": 3047367.8275683587
+    },
+    {
+      "strike": 3250,
+      "callOi": 39,
+      "putOi": 2487,
+      "totalOi": 2526,
+      "distancePct": -0.11121563822921335,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1207,17 +1244,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 46.8901055924912,
-      "deltaExposure": -230821197.8145153,
-      "gammaExposure": 4954635.0006069625,
-      "vannaExposure": 2839251.015886033
+      "daysToExpiry": 44.25851148060174,
+      "deltaExposure": -48102458.193307295,
+      "gammaExposure": -12929894.773155581,
+      "vannaExposure": 6138257.669478554
     },
     {
       "strike": 4755,
       "callOi": 2472,
       "putOi": 31,
       "totalOi": 2503,
-      "distancePct": 0.3089689839042236,
+      "distancePct": 0.3003598892984894,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1227,16 +1264,16 @@
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 81.36875749101078,
-      "deltaExposure": -1807448.8146496434,
-      "gammaExposure": 2154549.0773033053,
-      "vannaExposure": 2475741.662424316
+      "deltaExposure": -277502.13710623793,
+      "gammaExposure": 2472432.6459274925,
+      "vannaExposure": 2773027.3149792096
     },
     {
       "strike": 4645,
       "callOi": 2463,
       "putOi": 14,
       "totalOi": 2477,
-      "distancePct": 0.27868789279392614,
+      "distancePct": 0.2702779570539397,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1246,54 +1283,16 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 82.31328219620508,
-      "deltaExposure": 11026283.326132907,
-      "gammaExposure": 3411768.9321042867,
-      "vannaExposure": 3587714.4624264473
-    },
-    {
-      "strike": 3250,
-      "callOi": 39,
-      "putOi": 2379,
-      "totalOi": 2418,
-      "distancePct": -0.1053313990139376,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 44.69065343258892,
-      "deltaExposure": -54740642.63324554,
-      "gammaExposure": -13935154.943691865,
-      "vannaExposure": 6235281.959734588
+      "deltaExposure": 13532552.672836957,
+      "gammaExposure": 3868734.2593288706,
+      "vannaExposure": 3961867.4266704647
     },
     {
       "strike": 4350,
-      "callOi": 2205,
+      "callOi": 2191,
       "putOi": 187,
-      "totalOi": 2392,
-      "distancePct": 0.19747951208903738,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 45.647157190635454,
-      "deltaExposure": -48974230.62199256,
-      "gammaExposure": 3864790.3870261963,
-      "vannaExposure": 2972610.8076224215
-    },
-    {
-      "strike": 3595,
-      "callOi": 2246,
-      "putOi": 71,
-      "totalOi": 2317,
-      "distancePct": -0.010358885986186346,
+      "totalOi": 2378,
+      "distancePct": 0.18960368421628368,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1302,17 +1301,36 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 52.74536037980147,
-      "deltaExposure": 446332631.93939245,
-      "gammaExposure": 34032791.18215917,
-      "vannaExposure": -886559.9881985683
+      "daysToExpiry": 45.726240538267454,
+      "deltaExposure": -46176412.09580721,
+      "gammaExposure": 4461611.594746714,
+      "vannaExposure": 3308253.4209362925
+    },
+    {
+      "strike": 3595,
+      "callOi": 2246,
+      "putOi": 74,
+      "totalOi": 2320,
+      "distancePct": -0.016867759825852917,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 52.796982758620686,
+      "deltaExposure": 472985320.14840966,
+      "gammaExposure": 33730455.08307255,
+      "vannaExposure": -1806402.4419412746
     },
     {
       "strike": 4900,
       "callOi": 2182,
       "putOi": 19,
       "totalOi": 2201,
-      "distancePct": 0.34888496764052485,
+      "distancePct": 0.34001334543903217,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1322,35 +1340,35 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 41.473421172194456,
-      "deltaExposure": -6258784.517041758,
-      "gammaExposure": 160529.66630274957,
-      "vannaExposure": 203804.5439495123
+      "deltaExposure": -6173219.014474057,
+      "gammaExposure": 194647.50525067485,
+      "vannaExposure": 241730.8649130445
     },
     {
       "strike": 4525,
-      "callOi": 2153,
+      "callOi": 2152,
       "putOi": 11,
-      "totalOi": 2164,
-      "distancePct": 0.24565397521905613,
+      "totalOi": 2163,
+      "distancePct": 0.2374613036962491,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24000000000000002,
+      "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 29.986598890942698,
-      "deltaExposure": -2553637.081563549,
-      "gammaExposure": 407810.9288507407,
-      "vannaExposure": 379262.07606120035
+      "daysToExpiry": 29.988441978733242,
+      "deltaExposure": -2235647.5604221313,
+      "gammaExposure": 514400.80067455757,
+      "vannaExposure": 464061.32549900876
     },
     {
       "strike": 5400,
       "callOi": 2135,
       "putOi": 0,
       "totalOi": 2135,
-      "distancePct": 0.48652629086914984,
+      "distancePct": 0.4767494010960763,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1360,35 +1378,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 49.87400468384075,
-      "deltaExposure": 22024.732946819247,
-      "gammaExposure": 8130.867699769821,
-      "vannaExposure": 13622.21153978421
-    },
-    {
-      "strike": 5750,
-      "callOi": 2118,
-      "putOi": 0,
-      "totalOi": 2118,
-      "distancePct": 0.5828752171291873,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24000000000000002,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 51.42492917847026,
-      "deltaExposure": 391.19011003977704,
-      "gammaExposure": 205.36270573138793,
-      "vannaExposure": 396.81623247554535
+      "deltaExposure": 28267.716762596567,
+      "gammaExposure": 10375.5080470912,
+      "vannaExposure": 17095.195977600935
     },
     {
       "strike": 3200,
-      "callOi": 99,
-      "putOi": 1885,
-      "totalOi": 1984,
-      "distancePct": -0.11909553133680009,
+      "callOi": 129,
+      "putOi": 1940,
+      "totalOi": 2069,
+      "distancePct": -0.12488924379491775,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1397,36 +1396,55 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 52.18245967741935,
-      "deltaExposure": -14538453.907661736,
-      "gammaExposure": -9130310.790798344,
-      "vannaExposure": 4642183.308477051
+      "daysToExpiry": 53.30836152730788,
+      "deltaExposure": -859232.1251122002,
+      "gammaExposure": -8376052.60739012,
+      "vannaExposure": 4485573.624163854
+    },
+    {
+      "strike": 3870,
+      "callOi": 1577,
+      "putOi": 471,
+      "totalOi": 2048,
+      "distancePct": 0.05833707078552134,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 32.76806640625,
+      "deltaExposure": -9229961.0297478,
+      "gammaExposure": 18260333.18225301,
+      "vannaExposure": 4428969.685233165
     },
     {
       "strike": 5300,
-      "callOi": 1933,
+      "callOi": 1928,
       "putOi": 0,
-      "totalOi": 1933,
-      "distancePct": 0.45899802622342484,
+      "totalOi": 1928,
+      "distancePct": 0.44940218996466746,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24,
+      "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 43.50905328504915,
-      "deltaExposure": 34660.33935933486,
-      "gammaExposure": 12167.88202674723,
-      "vannaExposure": 19440.1683324009
+      "daysToExpiry": 43.47925311203319,
+      "deltaExposure": 43875.86534157859,
+      "gammaExposure": 15287.86619423786,
+      "vannaExposure": 24001.445318967184
     },
     {
       "strike": 5100,
-      "callOi": 1886,
+      "callOi": 1885,
       "putOi": 0,
-      "totalOi": 1886,
-      "distancePct": 0.40394149693197484,
+      "totalOi": 1885,
+      "distancePct": 0.39470776770184984,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1435,17 +1453,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 57.15694591728526,
-      "deltaExposure": 396725.6121196576,
-      "gammaExposure": 118729.18586548741,
-      "vannaExposure": 170859.3366495318
+      "daysToExpiry": 57.15809018567639,
+      "deltaExposure": 485898.6228394526,
+      "gammaExposure": 143686.2375114546,
+      "vannaExposure": 202804.62590034129
     },
     {
       "strike": 4160,
       "callOi": 1365,
       "putOi": 449,
       "totalOi": 1814,
-      "distancePct": 0.1451758092621599,
+      "distancePct": 0.1376439830666069,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1454,17 +1472,17 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 44.42337375964719,
-      "deltaExposure": -124906945.31833208,
-      "gammaExposure": 4574762.948092444,
-      "vannaExposure": 2661359.5096057965
+      "daysToExpiry": 44.4393605292172,
+      "deltaExposure": -119864869.35044786,
+      "gammaExposure": 5151258.131324963,
+      "vannaExposure": 2854532.2257995917
     },
     {
       "strike": 5600,
       "callOi": 1793,
       "putOi": 0,
       "totalOi": 1793,
-      "distancePct": 0.5415828201605999,
+      "distancePct": 0.531443823358894,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1474,16 +1492,35 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 66.93251533742331,
-      "deltaExposure": 43251.35090026275,
-      "gammaExposure": 14990.963547996565,
-      "vannaExposure": 27442.931384706237
+      "deltaExposure": 54642.65576167413,
+      "gammaExposure": 18681.029065085262,
+      "vannaExposure": 33684.387947964904
+    },
+    {
+      "strike": 3880,
+      "callOi": 1410,
+      "putOi": 295,
+      "totalOi": 1705,
+      "distancePct": 0.06107179189866222,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 31.84692082111437,
+      "deltaExposure": 18612136.821671367,
+      "gammaExposure": 17361470.671616923,
+      "vannaExposure": 4415136.647291403
     },
     {
       "strike": 8000,
       "callOi": 1603,
       "putOi": 0,
       "totalOi": 1603,
-      "distancePct": 1.2022611716579998,
+      "distancePct": 1.1877768905127055,
       "expiryCount": 2,
       "expiryDates": [
         "2026-12-28",
@@ -1492,35 +1529,35 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 52.7024329382408,
-      "deltaExposure": 0,
-      "gammaExposure": 8.622035857810641e-9,
-      "vannaExposure": 2.8518258875038444e-8
+      "deltaExposure": 2.9780767269081296e-8,
+      "gammaExposure": 1.5726289043237655e-8,
+      "vannaExposure": 5.158390787761995e-8
     },
     {
       "strike": 3825,
-      "callOi": 359,
-      "putOi": 1119,
-      "totalOi": 1478,
-      "distancePct": 0.052956122698981145,
+      "callOi": 361,
+      "putOi": 1120,
+      "totalOi": 1481,
+      "distancePct": 0.04603082577638737,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24000000000000002,
+      "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 58.332882273342356,
-      "deltaExposure": -241933367.52115446,
-      "gammaExposure": -9323949.462687574,
-      "vannaExposure": -2227133.672236884
+      "daysToExpiry": 58.345037137069546,
+      "deltaExposure": -229957235.09654534,
+      "gammaExposure": -9588471.226928517,
+      "vannaExposure": -2027077.8798206686
     },
     {
       "strike": 5250,
       "callOi": 1415,
       "putOi": 0,
       "totalOi": 1415,
-      "distancePct": 0.44523389390056234,
+      "distancePct": 0.43572858439896306,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1530,16 +1567,16 @@
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 39.33498233215548,
-      "deltaExposure": 35274.821473883414,
-      "gammaExposure": 11700.770709317356,
-      "vannaExposure": 18241.857483279906
+      "deltaExposure": 44155.31381516058,
+      "gammaExposure": 14518.87417671764,
+      "vannaExposure": 22233.50862997397
     },
     {
       "strike": 3810,
-      "callOi": 1000,
+      "callOi": 1006,
       "putOi": 357,
-      "totalOi": 1357,
-      "distancePct": 0.0488268830021224,
+      "totalOi": 1363,
+      "distancePct": 0.04192874410667605,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1548,36 +1585,17 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 30.651436993367724,
-      "deltaExposure": -5899678.610093772,
-      "gammaExposure": 10796201.468021166,
-      "vannaExposure": 2253542.411323298
+      "daysToExpiry": 30.630961115187088,
+      "deltaExposure": 10425878.169953497,
+      "gammaExposure": 11675739.62325642,
+      "vannaExposure": 2115383.8047511526
     },
     {
       "strike": 3150,
       "callOi": 175,
-      "putOi": 1171,
-      "totalOi": 1346,
-      "distancePct": -0.1328596636596626,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 50.78231797919762,
-      "deltaExposure": 39608417.18732631,
-      "gammaExposure": -4035739.8562709233,
-      "vannaExposure": 2305434.535577505
-    },
-    {
-      "strike": 4950,
-      "callOi": 1329,
-      "putOi": 1,
-      "totalOi": 1330,
-      "distancePct": 0.36264909996338734,
+      "putOi": 1180,
+      "totalOi": 1355,
+      "distancePct": -0.13856284936062216,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1586,17 +1604,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 42.927067669172935,
-      "deltaExposure": 156443.86197403516,
-      "gammaExposure": 136237.18549543805,
-      "vannaExposure": 179291.61306094055
+      "daysToExpiry": 50.63911439114391,
+      "deltaExposure": 42735793.69071099,
+      "gammaExposure": -3670552.9873103495,
+      "vannaExposure": 2196687.025930088
+    },
+    {
+      "strike": 4950,
+      "callOi": 1330,
+      "putOi": 1,
+      "totalOi": 1331,
+      "distancePct": 0.35368695100473657,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 42.91435011269722,
+      "deltaExposure": 255555.90005383344,
+      "gammaExposure": 160323.72142426687,
+      "vannaExposure": 206573.87106364183
     },
     {
       "strike": 7900,
       "callOi": 1326,
       "putOi": 0,
       "totalOi": 1326,
-      "distancePct": 1.1747329070122747,
+      "distancePct": 1.1604296793812967,
       "expiryCount": 2,
       "expiryDates": [
         "2026-12-28",
@@ -1605,35 +1642,16 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 53.75339366515837,
-      "deltaExposure": 2.54357973413913e-8,
-      "gammaExposure": 2.291928754128356e-8,
-      "vannaExposure": 7.460663385949098e-8
-    },
-    {
-      "strike": 3855,
-      "callOi": 554,
-      "putOi": 733,
-      "totalOi": 1287,
-      "distancePct": 0.06121460209269865,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 54.34188034188034,
-      "deltaExposure": -137862033.80884966,
-      "gammaExposure": -2365772.3063341314,
-      "vannaExposure": -624977.876437662
+      "deltaExposure": 5.120839249927393e-8,
+      "gammaExposure": 4.140609419028057e-8,
+      "vannaExposure": 1.3364625243138723e-7
     },
     {
       "strike": 3350,
       "callOi": 2,
-      "putOi": 1283,
-      "totalOi": 1285,
-      "distancePct": -0.0778031343682126,
+      "putOi": 1301,
+      "totalOi": 1303,
+      "distancePct": -0.08386842709780452,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1642,17 +1660,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 44.76108949416342,
-      "deltaExposure": -68203124.02279288,
-      "gammaExposure": -12732620.550677212,
-      "vannaExposure": 4108846.1040242687
+      "daysToExpiry": 44.65617805065234,
+      "deltaExposure": -61263579.214462966,
+      "gammaExposure": -11822498.643819159,
+      "vannaExposure": 4138318.516157947
+    },
+    {
+      "strike": 3855,
+      "callOi": 556,
+      "putOi": 733,
+      "totalOi": 1289,
+      "distancePct": 0.05423498911581002,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24000000000000002,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 54.27540729247479,
+      "deltaExposure": -127248436.51109129,
+      "gammaExposure": -2480326.562805649,
+      "vannaExposure": -586976.7876041341
     },
     {
       "strike": 7000,
       "callOi": 1235,
       "putOi": 0,
       "totalOi": 1235,
-      "distancePct": 0.9269785252007499,
+      "distancePct": 0.9143047791986174,
       "expiryCount": 2,
       "expiryDates": [
         "2026-12-28",
@@ -1661,16 +1698,35 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 49.31740890688259,
-      "deltaExposure": 0.00048103169715974604,
-      "gammaExposure": 0.0003658802864759614,
-      "vannaExposure": 0.0010066174228078942
+      "deltaExposure": 0.0008003154466961438,
+      "gammaExposure": 0.0006029286132639876,
+      "vannaExposure": 0.001642212348035192
     },
     {
       "strike": 5050,
-      "callOi": 1214,
+      "callOi": 1215,
       "putOi": 4,
-      "totalOi": 1218,
-      "distancePct": 0.39017736460911234,
+      "totalOi": 1219,
+      "distancePct": 0.38103416213614544,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 68.85561936013126,
+      "deltaExposure": -575487.9239318322,
+      "gammaExposure": 237325.93829298308,
+      "vannaExposure": 325643.2666612076
+    },
+    {
+      "strike": 4175,
+      "callOi": 978,
+      "putOi": 207,
+      "totalOi": 1185,
+      "distancePct": 0.14174606473631823,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1679,17 +1735,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 68.8440065681445,
-      "deltaExposure": -716330.7740747017,
-      "gammaExposure": 199963.00296306316,
-      "vannaExposure": 279878.68499394326
+      "daysToExpiry": 40.28354430379747,
+      "deltaExposure": -53217555.92335816,
+      "gammaExposure": 3614546.17228336,
+      "vannaExposure": 2055154.7305086656
     },
     {
       "strike": 5550,
       "callOi": 1174,
       "putOi": 0,
       "totalOi": 1174,
-      "distancePct": 0.5278186878377373,
+      "distancePct": 0.5177702177931895,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1699,35 +1755,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 54.00851788756388,
-      "deltaExposure": 1555.9796716197066,
-      "gammaExposure": 753.7956698415683,
-      "vannaExposure": 1345.4361815946156
-    },
-    {
-      "strike": 4175,
-      "callOi": 965,
-      "putOi": 207,
-      "totalOi": 1172,
-      "distancePct": 0.14930504895901864,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 40.343856655290104,
-      "deltaExposure": -56138757.00322339,
-      "gammaExposure": 3123851.2508694185,
-      "vannaExposure": 1862951.043097322
+      "deltaExposure": 2153.0717850296887,
+      "gammaExposure": 1032.0194677556897,
+      "vannaExposure": 1813.580351730101
     },
     {
       "strike": 3625,
       "callOi": 870,
-      "putOi": 256,
-      "totalOi": 1126,
-      "distancePct": -0.0021004065924688474,
+      "putOi": 295,
+      "totalOi": 1165,
+      "distancePct": -0.00866359648643027,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1736,17 +1773,17 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 47.02753108348135,
-      "deltaExposure": 121889433.76488496,
-      "gammaExposure": 9529775.61794311,
-      "vannaExposure": 86835.17404828958
+      "daysToExpiry": 46.27381974248927,
+      "deltaExposure": 129525699.537604,
+      "gammaExposure": 8634191.688854394,
+      "vannaExposure": -150149.06159995595
     },
     {
       "strike": 3525,
       "callOi": 50,
-      "putOi": 1074,
-      "totalOi": 1124,
-      "distancePct": -0.029628671238193845,
+      "putOi": 1085,
+      "totalOi": 1135,
+      "distancePct": -0.03601080761783909,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1755,17 +1792,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 47.23932384341637,
-      "deltaExposure": -117544506.54683393,
-      "gammaExposure": -17301997.646693278,
-      "vannaExposure": 1934929.4569837218
+      "daysToExpiry": 47.159471365638765,
+      "deltaExposure": -107222978.5720051,
+      "gammaExposure": -16808729.706244446,
+      "vannaExposure": 2340096.6245175917
     },
     {
       "strike": 4610,
       "callOi": 788,
       "putOi": 301,
       "totalOi": 1089,
-      "distancePct": 0.2690530001679224,
+      "distancePct": 0.2607064331579466,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1775,35 +1812,35 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 76.6198347107438,
-      "deltaExposure": -101207232.20516953,
-      "gammaExposure": 564437.2473238779,
-      "vannaExposure": 574645.4777236822
+      "deltaExposure": -100794344.32101323,
+      "gammaExposure": 646206.6451069723,
+      "vannaExposure": 640061.0877138057
     },
     {
       "strike": 4650,
       "callOi": 1049,
-      "putOi": 26,
-      "totalOi": 1075,
-      "distancePct": 0.28006430602621235,
+      "putOi": 21,
+      "totalOi": 1070,
+      "distancePct": 0.27164531761051014,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24,
+      "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 55.332093023255815,
-      "deltaExposure": -6527132.157411886,
-      "gammaExposure": 688527.4184236511,
-      "vannaExposure": 725053.6537824485
+      "daysToExpiry": 55.46915887850467,
+      "deltaExposure": -4252703.444713507,
+      "gammaExposure": 798512.4365687224,
+      "vannaExposure": 818795.8318308208
     },
     {
       "strike": 4660,
       "callOi": 568,
       "putOi": 473,
       "totalOi": 1041,
-      "distancePct": 0.2828171324907849,
+      "distancePct": 0.274380038723651,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1813,16 +1850,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 56.571565802113355,
-      "deltaExposure": -168742360.02367428,
-      "gammaExposure": 78295.33605685305,
-      "vannaExposure": 83347.39167455323
+      "deltaExposure": -169441703.86809304,
+      "gammaExposure": 89312.48030043184,
+      "vannaExposure": 92614.84470087088
     },
     {
       "strike": 6300,
       "callOi": 1031,
       "putOi": 0,
       "totalOi": 1031,
-      "distancePct": 0.7342806726806749,
+      "distancePct": 0.7228743012787556,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1832,16 +1869,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 53.201745877788554,
-      "deltaExposure": 176.74248482721742,
-      "gammaExposure": 76.3283857895068,
-      "vannaExposure": 177.19054028906103
+      "deltaExposure": 236.26155711559815,
+      "gammaExposure": 100.89386958197075,
+      "vannaExposure": 231.44339323914429
     },
     {
       "strike": 4130,
-      "callOi": 526,
+      "callOi": 529,
       "putOi": 481,
-      "totalOi": 1007,
-      "distancePct": 0.13691732986844238,
+      "totalOi": 1010,
+      "distancePct": 0.12943981972718427,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1850,17 +1887,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 75.70208540218471,
-      "deltaExposure": -126586414.70770401,
-      "gammaExposure": 293453.2034893752,
-      "vannaExposure": 165474.59991440678
+      "daysToExpiry": 75.64059405940594,
+      "deltaExposure": -122670555.65568084,
+      "gammaExposure": 335638.07226813294,
+      "vannaExposure": 179734.38257448134
     },
     {
       "strike": 6900,
       "callOi": 1006,
       "putOi": 0,
       "totalOi": 1006,
-      "distancePct": 0.8994502605550249,
+      "distancePct": 0.8869575680672086,
       "expiryCount": 2,
       "expiryDates": [
         "2026-12-28",
@@ -1869,16 +1906,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 52.20377733598409,
-      "deltaExposure": 0.0013087949834953213,
-      "gammaExposure": 0.0009748019995817672,
-      "vannaExposure": 0.00262345307762868
+      "deltaExposure": 0.002154231205448614,
+      "gammaExposure": 0.0015888847846681979,
+      "vannaExposure": 0.00423242829490587
     },
     {
       "strike": 3475,
       "callOi": 33,
-      "putOi": 962,
-      "totalOi": 995,
-      "distancePct": -0.04339280356105634,
+      "putOi": 972,
+      "totalOi": 1005,
+      "distancePct": -0.0496844131835435,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1887,17 +1924,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 44.164824120603015,
-      "deltaExposure": -86982939.4902733,
-      "gammaExposure": -13936274.260179194,
-      "vannaExposure": 2383974.554261685
+      "daysToExpiry": 43.98407960199005,
+      "deltaExposure": -78684666.24817407,
+      "gammaExposure": -13399297.881119484,
+      "vannaExposure": 2660029.881040928
     },
     {
       "strike": 4375,
       "callOi": 765,
       "putOi": 230,
       "totalOi": 995,
-      "distancePct": 0.20436157825046863,
+      "distancePct": 0.19644048699913588,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1907,16 +1944,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 38.98894472361809,
-      "deltaExposure": -78713961.73617403,
-      "gammaExposure": 950303.4020096386,
-      "vannaExposure": 753205.720356387
+      "deltaExposure": -78350605.348501,
+      "gammaExposure": 1104741.356784234,
+      "vannaExposure": 845123.1189517117
     },
     {
       "strike": 4125,
-      "callOi": 431,
+      "callOi": 437,
       "putOi": 532,
-      "totalOi": 963,
-      "distancePct": 0.13554091663615614,
+      "totalOi": 969,
+      "distancePct": 0.12807245917061383,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1925,36 +1962,17 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 46.07788161993769,
-      "deltaExposure": -168356870.986617,
-      "gammaExposure": 178300.20152483066,
-      "vannaExposure": 110294.16984681686
+      "daysToExpiry": 45.95356037151703,
+      "deltaExposure": -166036542.1399599,
+      "gammaExposure": 101474.45401176729,
+      "vannaExposure": 67300.57389591198
     },
     {
       "strike": 3770,
-      "callOi": 742,
+      "callOi": 718,
       "putOi": 215,
-      "totalOi": 957,
-      "distancePct": 0.0378155771438324,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24000000000000002,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 39.57262277951933,
-      "deltaExposure": 33181842.516993165,
-      "gammaExposure": 9422804.558999054,
-      "vannaExposure": 1562822.7905773085
-    },
-    {
-      "strike": 4325,
-      "callOi": 811,
-      "putOi": 56,
-      "totalOi": 867,
-      "distancePct": 0.19059744592760614,
+      "totalOi": 933,
+      "distancePct": 0.03098985965411252,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1963,17 +1981,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 45.37946943483276,
-      "deltaExposure": -12132947.042962298,
-      "gammaExposure": 1363511.990955161,
-      "vannaExposure": 1020218.7416737971
+      "daysToExpiry": 39.89067524115756,
+      "deltaExposure": 41826435.010279246,
+      "gammaExposure": 9439823.904368889,
+      "vannaExposure": 1306447.6269725603
+    },
+    {
+      "strike": 4325,
+      "callOi": 816,
+      "putOi": 56,
+      "totalOi": 872,
+      "distancePct": 0.18276688143343148,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 45.268348623853214,
+      "deltaExposure": -11018934.767623287,
+      "gammaExposure": 1574594.073578393,
+      "vannaExposure": 1133940.906113407
     },
     {
       "strike": 4415,
       "callOi": 842,
       "putOi": 0,
       "totalOi": 842,
-      "distancePct": 0.21537288410875863,
+      "distancePct": 0.2073793714516994,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -1983,16 +2020,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 54.434679334916865,
-      "deltaExposure": 6114288.692149669,
-      "gammaExposure": 1571335.8602003441,
-      "vannaExposure": 1305749.7433412871
+      "deltaExposure": 7276739.766198201,
+      "gammaExposure": 1823179.6905961928,
+      "vannaExposure": 1464866.3918469783
     },
     {
       "strike": 3875,
       "callOi": 483,
       "putOi": 347,
       "totalOi": 830,
-      "distancePct": 0.06672025502184364,
+      "distancePct": 0.05970443134209178,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2002,16 +2039,16 @@
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 46.90120481927711,
-      "deltaExposure": -56508594.56798684,
-      "gammaExposure": 1766844.2052655998,
-      "vannaExposure": 503634.14950335387
+      "deltaExposure": -49515371.46749832,
+      "gammaExposure": 1859637.76387194,
+      "vannaExposure": 479099.5311259053
     },
     {
       "strike": 3615,
       "callOi": 390,
       "putOi": 402,
       "totalOi": 792,
-      "distancePct": -0.004853233057041347,
+      "distancePct": -0.011398317599571151,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2020,17 +2057,35 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 49.573232323232325,
-      "deltaExposure": 9284183.2962629,
-      "gammaExposure": -353655.4082722338,
-      "vannaExposure": 5906.349712072815
+      "daysToExpiry": 49.64520202020202,
+      "deltaExposure": 18095346.550483674,
+      "gammaExposure": -358659.3129899737,
+      "vannaExposure": 16054.920341856465
+    },
+    {
+      "strike": 9000,
+      "callOi": 789,
+      "putOi": 0,
+      "totalOi": 789,
+      "distancePct": 1.4612490018267936,
+      "expiryCount": 2,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26"
+      ],
+      "impliedVol": 0.24000000000000002,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 32.248415716096325,
+      "deltaExposure": 0,
+      "gammaExposure": 2.1015181771554576e-14,
+      "vannaExposure": 7.924550723004305e-14
     },
     {
       "strike": 7500,
       "callOi": 777,
       "putOi": 0,
       "totalOi": 777,
-      "distancePct": 1.0646198484293747,
+      "distancePct": 1.0510408348556615,
       "expiryCount": 2,
       "expiryDates": [
         "2026-12-28",
@@ -2039,34 +2094,16 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 54.25353925353925,
-      "deltaExposure": 0.000001426288784254312,
-      "gammaExposure": 0.0000011937004390569235,
-      "vannaExposure": 0.000003627286794401654
-    },
-    {
-      "strike": 9000,
-      "callOi": 772,
-      "putOi": 0,
-      "totalOi": 772,
-      "distancePct": 1.4775438181152498,
-      "expiryCount": 2,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 31.747409326424872,
-      "deltaExposure": 0,
-      "gammaExposure": 9.481335115302668e-15,
-      "vannaExposure": 3.60135635350395e-14
+      "deltaExposure": 0.000002504893424743838,
+      "gammaExposure": 0.000002073014698240721,
+      "vannaExposure": 0.000006242254212070424
     },
     {
       "strike": 4725,
       "callOi": 754,
       "putOi": 11,
       "totalOi": 765,
-      "distancePct": 0.3007105045105061,
+      "distancePct": 0.29215572595906675,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2076,16 +2113,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 36.5843137254902,
-      "deltaExposure": -3629735.7375077954,
-      "gammaExposure": 94612.41977133825,
-      "vannaExposure": 105525.0291112074
+      "deltaExposure": -3578385.222129731,
+      "gammaExposure": 114813.58731838109,
+      "vannaExposure": 124877.14303654629
     },
     {
       "strike": 3050,
       "callOi": 0,
-      "putOi": 756,
-      "totalOi": 756,
-      "distancePct": -0.1603879283053876,
+      "putOi": 762,
+      "totalOi": 762,
+      "distancePct": -0.165910060492031,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2094,55 +2131,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 57.38492063492063,
-      "deltaExposure": -8382193.76668952,
-      "gammaExposure": -1816183.464579747,
-      "vannaExposure": 1284159.7126923806
-    },
-    {
-      "strike": 3870,
-      "callOi": 286,
-      "putOi": 470,
-      "totalOi": 756,
-      "distancePct": 0.06534384178955739,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 44.067460317460316,
-      "deltaExposure": -107960715.7799582,
-      "gammaExposure": -2103083.5502479183,
-      "vannaExposure": -612066.698790219
+      "daysToExpiry": 57.175853018372706,
+      "deltaExposure": -7315867.21746674,
+      "gammaExposure": -1616511.1956968838,
+      "vannaExposure": 1187181.2152856197
     },
     {
       "strike": 4370,
-      "callOi": 388,
+      "callOi": 390,
       "putOi": 362,
-      "totalOi": 750,
-      "distancePct": 0.2029851650181824,
+      "totalOi": 752,
+      "distancePct": 0.19507312644256544,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.23999999999999996,
+      "impliedVol": 0.23999999999999994,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 71.128,
-      "deltaExposure": -117758908.21105367,
-      "gammaExposure": 64544.1313629647,
-      "vannaExposure": 51127.76973140326
+      "daysToExpiry": 71.04654255319149,
+      "deltaExposure": -116921285.16771047,
+      "gammaExposure": 76316.69709991131,
+      "vannaExposure": 58324.836418811756
     },
     {
       "strike": 3575,
-      "callOi": 212,
+      "callOi": 210,
       "putOi": 528,
-      "totalOi": 740,
-      "distancePct": -0.015864538915331346,
+      "totalOi": 738,
+      "distancePct": -0.02233720205213468,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2151,36 +2169,36 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 50.027027027027025,
-      "deltaExposure": -32507653.948517445,
-      "gammaExposure": -4750783.790504966,
-      "vannaExposure": 228860.0802590399
+      "daysToExpiry": 50.09214092140921,
+      "deltaExposure": -25177728.731175713,
+      "gammaExposure": -4736416.977270127,
+      "vannaExposure": 358733.26099079597
     },
     {
       "strike": 3490,
       "callOi": 151,
-      "putOi": 581,
-      "totalOi": 732,
-      "distancePct": -0.0392635638641976,
+      "putOi": 585,
+      "totalOi": 736,
+      "distancePct": -0.045582331513832175,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.23999999999999996,
+      "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 51.04371584699454,
-      "deltaExposure": -26683081.95460937,
-      "gammaExposure": -6071214.330073292,
-      "vannaExposure": 908450.9078225241
+      "daysToExpiry": 50.86820652173913,
+      "deltaExposure": -20275063.397548065,
+      "gammaExposure": -5940527.272686338,
+      "vannaExposure": 1052705.401991954
     },
     {
       "strike": 3675,
-      "callOi": 300,
-      "putOi": 423,
-      "totalOi": 723,
-      "distancePct": 0.011663725730393652,
+      "callOi": 305,
+      "putOi": 430,
+      "totalOi": 735,
+      "distancePct": 0.00501000907927414,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2189,17 +2207,17 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 41.51728907330567,
-      "deltaExposure": -34264215.9762073,
-      "gammaExposure": -4167305.3382254336,
-      "vannaExposure": -205796.17883840116
+      "daysToExpiry": 41.69795918367347,
+      "deltaExposure": -25731947.222275462,
+      "gammaExposure": -4268418.29136889,
+      "vannaExposure": -94644.23663998334
     },
     {
       "strike": 4625,
       "callOi": 703,
       "putOi": 18,
       "totalOi": 721,
-      "distancePct": 0.27318223986478113,
+      "distancePct": 0.26480851482765794,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2209,16 +2227,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 59.54230235783634,
-      "deltaExposure": -3795861.266759009,
-      "gammaExposure": 612203.0703442188,
-      "vannaExposure": 631622.0029310717
+      "deltaExposure": -3383350.2539841295,
+      "gammaExposure": 702228.0428445298,
+      "vannaExposure": 705112.9821525102
     },
     {
       "strike": 5450,
       "callOi": 712,
       "putOi": 0,
       "totalOi": 712,
-      "distancePct": 0.5002904231920123,
+      "distancePct": 0.4904230066617807,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2228,16 +2246,35 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 42.4873595505618,
-      "deltaExposure": 11208.131480927019,
-      "gammaExposure": 3739.2141670949463,
-      "vannaExposure": 6420.025817828148
+      "deltaExposure": 14041.777132871548,
+      "gammaExposure": 4626.459081282349,
+      "vannaExposure": 7815.898850069566
+    },
+    {
+      "strike": 4225,
+      "callOi": 542,
+      "putOi": 151,
+      "totalOi": 693,
+      "distancePct": 0.15541967030202264,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 40.37229437229437,
+      "deltaExposure": -45115601.349084236,
+      "gammaExposure": 1038798.2023248314,
+      "vannaExposure": 638770.4535474797
     },
     {
       "strike": 3920,
       "callOi": 280,
       "putOi": 395,
       "totalOi": 675,
-      "distancePct": 0.07910797411241989,
+      "distancePct": 0.07201067635122575,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2247,16 +2284,16 @@
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 53.05925925925926,
-      "deltaExposure": -90569892.21392912,
-      "gammaExposure": -1322511.2258614772,
-      "vannaExposure": -443135.2492714152
+      "deltaExposure": -85868152.6482006,
+      "gammaExposure": -1404196.2364276473,
+      "vannaExposure": -431884.99538920674
     },
     {
       "strike": 4235,
       "callOi": 167,
       "putOi": 508,
       "totalOi": 675,
-      "distancePct": 0.16582200774645364,
+      "distancePct": 0.15815439141516352,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2266,16 +2303,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 48.41777777777778,
-      "deltaExposure": -172672970.74340892,
-      "gammaExposure": -1514563.5143886402,
-      "vannaExposure": -996693.7419318747
+      "deltaExposure": -172121311.34718636,
+      "gammaExposure": -1696949.1336948513,
+      "vannaExposure": -1070041.458251373
     },
     {
       "strike": 4005,
-      "callOi": 485,
+      "callOi": 474,
       "putOi": 184,
-      "totalOi": 669,
-      "distancePct": 0.10250699906128614,
+      "totalOi": 658,
+      "distancePct": 0.09525580581292324,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2284,74 +2321,55 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 59.98654708520179,
-      "deltaExposure": -27200688.347665623,
-      "gammaExposure": 2766234.247840006,
-      "vannaExposure": 1188630.6906236345
+      "daysToExpiry": 60.642857142857146,
+      "deltaExposure": -23507933.595306728,
+      "gammaExposure": 2854281.3584591663,
+      "vannaExposure": 1149275.0199142485
     },
     {
       "strike": 4850,
-      "callOi": 648,
+      "callOi": 649,
       "putOi": 2,
-      "totalOi": 650,
-      "distancePct": 0.33512083531766235,
+      "totalOi": 651,
+      "distancePct": 0.32633973987332776,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24,
+      "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 38.63230769230769,
-      "deltaExposure": -563451.3708485937,
-      "gammaExposure": 46870.71833867431,
-      "vannaExposure": 57403.60692571654
+      "daysToExpiry": 38.65745007680491,
+      "deltaExposure": -530540.1513277993,
+      "gammaExposure": 57644.32517454512,
+      "vannaExposure": 69003.8312248151
     },
     {
       "strike": 3275,
       "callOi": 0,
-      "putOi": 646,
-      "totalOi": 646,
-      "distancePct": -0.09844933285250634,
+      "putOi": 649,
+      "totalOi": 649,
+      "distancePct": -0.10437883544636115,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24,
+      "impliedVol": 0.23999999999999994,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 47.356037151702786,
-      "deltaExposure": -24140065.973387986,
-      "gammaExposure": -4726022.089880942,
-      "vannaExposure": 1964611.0851105044
-    },
-    {
-      "strike": 4225,
-      "callOi": 493,
-      "putOi": 151,
-      "totalOi": 644,
-      "distancePct": 0.16306918128188114,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 39.25931677018634,
-      "deltaExposure": -47180782.510382384,
-      "gammaExposure": 646607.4944889495,
-      "vannaExposure": 414543.0934898332
+      "daysToExpiry": 47.39137134052388,
+      "deltaExposure": -21435421.392254706,
+      "gammaExposure": -4312389.467580105,
+      "vannaExposure": 1910544.8592928175
     },
     {
       "strike": 4430,
       "callOi": 376,
       "putOi": 258,
       "totalOi": 634,
-      "distancePct": 0.21950212380561737,
+      "distancePct": 0.21148145312141073,
       "expiryCount": 2,
       "expiryDates": [
         "2026-12-28",
@@ -2360,16 +2378,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 50.10567823343849,
-      "deltaExposure": -89582136.00893629,
-      "gammaExposure": 56959.3146171351,
-      "vannaExposure": 47936.70713118075
+      "deltaExposure": -89493033.14135697,
+      "gammaExposure": 70455.1156195374,
+      "vannaExposure": 57331.71770957987
     },
     {
       "strike": 5800,
       "callOi": 631,
       "putOi": 0,
       "totalOi": 631,
-      "distancePct": 0.5966393494520499,
+      "distancePct": 0.5861382456217116,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2379,16 +2397,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 41.20760697305864,
-      "deltaExposure": 68.17531737463023,
-      "gammaExposure": 32.27557307992902,
-      "vannaExposure": 63.61025079162157
+      "deltaExposure": 93.79040854203416,
+      "gammaExposure": 44.31291387231591,
+      "vannaExposure": 86.10487346350814
     },
     {
       "strike": 5520,
-      "callOi": 316,
+      "callOi": 326,
       "putOi": 300,
-      "totalOi": 616,
-      "distancePct": 0.5195602084440198,
+      "totalOi": 626,
+      "distancePct": 0.5095660544537669,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2397,17 +2415,17 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 54.339285714285715,
-      "deltaExposure": -108323004.55889632,
-      "gammaExposure": 19.329553986452638,
-      "vannaExposure": 34.226997887421064
+      "daysToExpiry": 54.349840255591054,
+      "deltaExposure": -109039754.16685516,
+      "gammaExposure": 34.81926313939005,
+      "vannaExposure": 60.59693216770965
     },
     {
       "strike": 3580,
       "callOi": 397,
-      "putOi": 199,
-      "totalOi": 596,
-      "distancePct": -0.014488125683045095,
+      "putOi": 203,
+      "totalOi": 600,
+      "distancePct": -0.02096984149556424,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2416,36 +2434,74 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 37.00335570469799,
-      "deltaExposure": 56316341.234308295,
-      "gammaExposure": 4519280.344081713,
-      "vannaExposure": -240658.47177924824
+      "daysToExpiry": 36.93,
+      "deltaExposure": 63759291.02273613,
+      "gammaExposure": 4314150.245048824,
+      "vannaExposure": -348513.83677175036
+    },
+    {
+      "strike": 3980,
+      "callOi": 458,
+      "putOi": 141,
+      "totalOi": 599,
+      "distancePct": 0.08841900303007104,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 55.1135225375626,
+      "deltaExposure": -12125318.871562503,
+      "gammaExposure": 3134569.9371344736,
+      "vannaExposure": 1166266.3556615436
+    },
+    {
+      "strike": 4040,
+      "callOi": 252,
+      "putOi": 336,
+      "totalOi": 588,
+      "distancePct": 0.10482732970891634,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24000000000000002,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 50.26190476190476,
+      "deltaExposure": -93238183.94271708,
+      "gammaExposure": -1035246.1067115346,
+      "vannaExposure": -452687.0545558579
     },
     {
       "strike": 4075,
-      "callOi": 191,
-      "putOi": 384,
-      "totalOi": 575,
-      "distancePct": 0.12177678431329364,
+      "callOi": 197,
+      "putOi": 382,
+      "totalOi": 579,
+      "distancePct": 0.11439885360490942,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24,
+      "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 47.29565217391304,
-      "deltaExposure": -119734166.9583847,
-      "gammaExposure": -1231087.477857377,
-      "vannaExposure": -616660.2723324911
+      "daysToExpiry": 47.09844559585492,
+      "deltaExposure": -117209828.14876789,
+      "gammaExposure": -1321991.1660890537,
+      "vannaExposure": -625630.2234209483
     },
     {
       "strike": 3885,
-      "callOi": 291,
-      "putOi": 280,
-      "totalOi": 571,
-      "distancePct": 0.06947308148641615,
+      "callOi": 293,
+      "putOi": 281,
+      "totalOi": 574,
+      "distancePct": 0.06243915245523266,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2454,17 +2510,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 51.1138353765324,
-      "deltaExposure": -52440668.625704385,
-      "gammaExposure": 168112.3506799776,
-      "vannaExposure": 47058.66281060591
+      "daysToExpiry": 51.08188153310105,
+      "deltaExposure": -48043426.4815984,
+      "gammaExposure": 209568.62792735003,
+      "vannaExposure": 53003.71679118271
     },
     {
       "strike": 4385,
       "callOi": 304,
       "putOi": 267,
       "totalOi": 571,
-      "distancePct": 0.20711440471504114,
+      "distancePct": 0.19917520811227676,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2474,16 +2530,35 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 50.60245183887916,
-      "deltaExposure": -92125814.45818084,
-      "gammaExposure": 140188.30181343024,
-      "vannaExposure": 113101.81021593463
+      "deltaExposure": -91959334.62950313,
+      "gammaExposure": 157418.08038349918,
+      "vannaExposure": 122675.96052101997
     },
     {
-      "strike": 3980,
-      "callOi": 414,
-      "putOi": 143,
-      "totalOi": 557,
-      "distancePct": 0.0956249328998549,
+      "strike": 3720,
+      "callOi": 226,
+      "putOi": 329,
+      "totalOi": 555,
+      "distancePct": 0.01731625408840811,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 34.69189189189189,
+      "deltaExposure": -35411827.3106032,
+      "gammaExposure": -1911915.8597221668,
+      "vannaExposure": -161135.37569711072
+    },
+    {
+      "strike": 4135,
+      "callOi": 266,
+      "putOi": 279,
+      "totalOi": 545,
+      "distancePct": 0.1308071802837547,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2492,36 +2567,17 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 57.25673249551167,
-      "deltaExposure": -17876006.21987363,
-      "gammaExposure": 2463039.131594304,
-      "vannaExposure": 988888.555356663
-    },
-    {
-      "strike": 4040,
-      "callOi": 216,
-      "putOi": 336,
-      "totalOi": 552,
-      "distancePct": 0.11214189168728989,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 51.42391304347826,
-      "deltaExposure": -96735772.47381102,
-      "gammaExposure": -1244705.8166070404,
-      "vannaExposure": -575058.812890494
+      "daysToExpiry": 60.508256880733946,
+      "deltaExposure": -79787720.22938323,
+      "gammaExposure": -122578.79454279703,
+      "vannaExposure": -74399.57339379482
     },
     {
       "strike": 3960,
       "callOi": 440,
-      "putOi": 103,
-      "totalOi": 543,
-      "distancePct": 0.0901192799707099,
+      "putOi": 104,
+      "totalOi": 544,
+      "distancePct": 0.08294956080378928,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2530,36 +2586,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 48.24309392265194,
-      "deltaExposure": -5438075.443692861,
-      "gammaExposure": 3410494.685907528,
-      "vannaExposure": 1282952.2433938934
-    },
-    {
-      "strike": 3720,
-      "callOi": 233,
-      "putOi": 299,
-      "totalOi": 532,
-      "distancePct": 0.0240514448209699,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 33.056390977443606,
-      "deltaExposure": -35295570.44206917,
-      "gammaExposure": -1234489.3831580835,
-      "vannaExposure": -136905.06525368875
+      "daysToExpiry": 48.20220588235294,
+      "deltaExposure": -2018452.1565920631,
+      "gammaExposure": 3697040.513892879,
+      "vannaExposure": 1288483.8875704936
     },
     {
       "strike": 5225,
       "callOi": 532,
       "putOi": 0,
       "totalOi": 532,
-      "distancePct": 0.4383518277391311,
+      "distancePct": 0.42889178161611086,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2569,16 +2606,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 70.47368421052632,
-      "deltaExposure": 134174.55115142168,
-      "gammaExposure": 39815.332010288934,
-      "vannaExposure": 61388.907369276836
+      "deltaExposure": 164023.7891247189,
+      "gammaExposure": 47906.134542615706,
+      "vannaExposure": 72546.37146290854
     },
     {
       "strike": 5775,
       "callOi": 526,
       "putOi": 0,
       "totalOi": 526,
-      "distancePct": 0.5897572832906186,
+      "distancePct": 0.5793014428388593,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2588,16 +2625,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 43.02661596958175,
-      "deltaExposure": 103.22992319289901,
-      "gammaExposure": 46.06944181229027,
-      "vannaExposure": 90.01918703753685
+      "deltaExposure": 139.4983837222684,
+      "gammaExposure": 62.16205478795568,
+      "vannaExposure": 119.73810705025585
     },
     {
       "strike": 2950,
       "callOi": 223,
       "putOi": 299,
       "totalOi": 522,
-      "distancePct": -0.1879161929511126,
+      "distancePct": -0.1932572716234398,
       "expiryCount": 2,
       "expiryDates": [
         "2026-12-28",
@@ -2606,54 +2643,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 52.388888888888886,
-      "deltaExposure": 78577596.06547996,
-      "gammaExposure": -38130.76141580844,
-      "vannaExposure": 32427.65231337164
-    },
-    {
-      "strike": 3880,
-      "callOi": 227,
-      "putOi": 295,
-      "totalOi": 522,
-      "distancePct": 0.0680966682541299,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 45.09770114942529,
-      "deltaExposure": -65720855.69314754,
-      "gammaExposure": -706666.1704654327,
-      "vannaExposure": -220481.21176736
-    },
-    {
-      "strike": 4135,
-      "callOi": 240,
-      "putOi": 279,
-      "totalOi": 519,
-      "distancePct": 0.13829374310072864,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 62.29287090558767,
-      "deltaExposure": -81702239.01801407,
-      "gammaExposure": -215004.60703349742,
-      "vannaExposure": -127994.64158924913
+      "deltaExposure": 79434504.29388058,
+      "gammaExposure": -31893.41807091746,
+      "vannaExposure": 27994.436878735683
     },
     {
       "strike": 4570,
       "callOi": 493,
       "putOi": 20,
       "totalOi": 513,
-      "distancePct": 0.25804169430963236,
+      "distancePct": 0.2497675487053831,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2663,35 +2662,35 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 29.77777777777778,
-      "deltaExposure": -6984423.656582549,
-      "gammaExposure": 43675.96693823588,
-      "vannaExposure": 42475.620611858154
+      "deltaExposure": -6974873.86175983,
+      "gammaExposure": 56067.527979069666,
+      "vannaExposure": 52943.127703157916
     },
     {
-      "strike": 3545,
-      "callOi": 48,
-      "putOi": 448,
-      "totalOi": 496,
-      "distancePct": -0.024123018309048845,
+      "strike": 3725,
+      "callOi": 198,
+      "putOi": 311,
+      "totalOi": 509,
+      "distancePct": 0.01868361464497855,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24000000000000002,
+      "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 53.02217741935484,
-      "deltaExposure": -49828239.17253249,
-      "gammaExposure": -6007943.764304303,
-      "vannaExposure": 506068.73613332113
+      "daysToExpiry": 47.220039292730846,
+      "deltaExposure": -34504207.74196662,
+      "gammaExposure": -1351812.755201925,
+      "vannaExposure": -142017.65697415854
     },
     {
       "strike": 4140,
       "callOi": 82,
       "putOi": 414,
       "totalOi": 496,
-      "distancePct": 0.13967015633301488,
+      "distancePct": 0.13217454084032515,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2701,16 +2700,54 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 50.55443548387097,
-      "deltaExposure": -135797789.41098607,
-      "gammaExposure": -1994350.9455557,
-      "vannaExposure": -1121790.3745008688
+      "deltaExposure": -134772808.44600245,
+      "gammaExposure": -2211176.739768422,
+      "vannaExposure": -1182913.0687902148
+    },
+    {
+      "strike": 3790,
+      "callOi": 185,
+      "putOi": 310,
+      "totalOi": 495,
+      "distancePct": 0.036459301880394285,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 44.98383838383838,
+      "deltaExposure": -51204382.95707607,
+      "gammaExposure": -2054614.3541284213,
+      "vannaExposure": -335361.3793960101
+    },
+    {
+      "strike": 3545,
+      "callOi": 48,
+      "putOi": 444,
+      "totalOi": 492,
+      "distancePct": -0.030541365391557326,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 53.1239837398374,
+      "deltaExposure": -44707062.19976604,
+      "gammaExposure": -5823359.725595812,
+      "vannaExposure": 650186.6129177797
     },
     {
       "strike": 3970,
       "callOi": 314,
       "putOi": 176,
       "totalOi": 490,
-      "distancePct": 0.09287210643528239,
+      "distancePct": 0.08568428191693016,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2719,17 +2756,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 35.66938775510204,
-      "deltaExposure": -43133768.25195637,
-      "gammaExposure": 1233414.4406544582,
-      "vannaExposure": 462901.9668431424
+      "daysToExpiry": 35.61224489795919,
+      "deltaExposure": -40244320.54155482,
+      "gammaExposure": 1441764.5284753516,
+      "vannaExposure": 501872.9722436258
     },
     {
       "strike": 3775,
-      "callOi": 272,
-      "putOi": 207,
-      "totalOi": 479,
-      "distancePct": 0.039191990376118646,
+      "callOi": 277,
+      "putOi": 205,
+      "totalOi": 482,
+      "distancePct": 0.03235722021068296,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2738,36 +2775,55 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 32.816283924843425,
-      "deltaExposure": -22754637.720337965,
-      "gammaExposure": 1072643.2849496617,
-      "vannaExposure": 186009.59508076558
+      "daysToExpiry": 32.8941908713693,
+      "deltaExposure": -15862501.649687793,
+      "gammaExposure": 1253043.961489912,
+      "vannaExposure": 182441.95345097012
+    },
+    {
+      "strike": 3975,
+      "callOi": 263,
+      "putOi": 219,
+      "totalOi": 482,
+      "distancePct": 0.0870516424735006,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 41.13070539419087,
+      "deltaExposure": -53299701.08494758,
+      "gammaExposure": 474786.26365223224,
+      "vannaExposure": 172377.50456046287
     },
     {
       "strike": 4495,
-      "callOi": 440,
+      "callOi": 444,
       "putOi": 36,
-      "totalOi": 476,
-      "distancePct": 0.23739549582533864,
+      "totalOi": 480,
+      "distancePct": 0.22925714035682646,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24,
+      "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 33.23109243697479,
-      "deltaExposure": -12369319.975460382,
-      "gammaExposure": 113672.12740946734,
-      "vannaExposure": 102815.64829061585
+      "daysToExpiry": 33.645833333333336,
+      "deltaExposure": -12256976.833424693,
+      "gammaExposure": 151370.98147677432,
+      "vannaExposure": 132784.4852204401
     },
     {
       "strike": 4480,
       "callOi": 317,
       "putOi": 156,
       "totalOi": 473,
-      "distancePct": 0.23326625612847987,
+      "distancePct": 0.22515505868711513,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2777,16 +2833,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 43.530655391120504,
-      "deltaExposure": -54589354.76234132,
-      "gammaExposure": 176967.9458553868,
-      "vannaExposure": 158104.2960049447
+      "deltaExposure": -54655108.564705454,
+      "gammaExposure": 206654.8522372438,
+      "vannaExposure": 178912.58584058064
     },
     {
       "strike": 4475,
       "callOi": 333,
       "putOi": 137,
       "totalOi": 470,
-      "distancePct": 0.23188984289619363,
+      "distancePct": 0.2237876981305447,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2796,16 +2852,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 37.44255319148936,
-      "deltaExposure": -48342183.89712235,
-      "gammaExposure": 76892.62943304733,
-      "vannaExposure": 67906.41163651134
+      "deltaExposure": -48449444.524154484,
+      "gammaExposure": 95147.40251265146,
+      "vannaExposure": 81398.65848088797
     },
     {
-      "strike": 3975,
-      "callOi": 248,
-      "putOi": 219,
-      "totalOi": 467,
-      "distancePct": 0.09424851966756864,
+      "strike": 3760,
+      "callOi": 212,
+      "putOi": 257,
+      "totalOi": 469,
+      "distancePct": 0.028255138540971638,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2814,17 +2870,17 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 41.61670235546038,
-      "deltaExposure": -56559420.08710034,
-      "gammaExposure": 304267.4629662828,
-      "vannaExposure": 119747.68840050402
+      "daysToExpiry": 35.127931769722814,
+      "deltaExposure": -32075982.38772896,
+      "gammaExposure": -1594559.9105539615,
+      "vannaExposure": -182642.08095428345
     },
     {
       "strike": 3620,
       "callOi": 159,
-      "putOi": 306,
-      "totalOi": 465,
-      "distancePct": -0.003476819824755097,
+      "putOi": 309,
+      "totalOi": 468,
+      "distancePct": -0.01003095704300071,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2833,36 +2889,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 43.70322580645161,
-      "deltaExposure": -20802140.403005056,
-      "gammaExposure": -3003001.3519697892,
-      "vannaExposure": 11224.09949142459
+      "daysToExpiry": 43.71367521367522,
+      "deltaExposure": -15524244.932266247,
+      "gammaExposure": -3036560.5915707275,
+      "vannaExposure": 94626.20719731197
+    },
+    {
+      "strike": 3660,
+      "callOi": 133,
+      "putOi": 329,
+      "totalOi": 462,
+      "distancePct": 0.0009079274095628176,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 39.7965367965368,
+      "deltaExposure": -33895900.86795973,
+      "gammaExposure": -3747527.007717843,
+      "vannaExposure": -61457.20530621082
     },
     {
       "strike": 3945,
-      "callOi": 308,
+      "callOi": 306,
       "putOi": 152,
-      "totalOi": 460,
-      "distancePct": 0.08599004027385114,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24000000000000002,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 69.70869565217392,
-      "deltaExposure": -18417557.418017216,
-      "gammaExposure": 1570396.2723516186,
-      "vannaExposure": 588072.3114360169
-    },
-    {
-      "strike": 3820,
-      "callOi": 215,
-      "putOi": 238,
-      "totalOi": 453,
-      "distancePct": 0.0515797094666949,
+      "totalOi": 458,
+      "distancePct": 0.07884747913407796,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2871,17 +2927,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 34.89403973509934,
-      "deltaExposure": -45294214.85003549,
-      "gammaExposure": -194203.29024019634,
-      "vannaExposure": -50346.83312466291
+      "daysToExpiry": 69.58951965065502,
+      "deltaExposure": -15562199.490905821,
+      "gammaExposure": 1590082.6961381228,
+      "vannaExposure": 552362.8747492932
+    },
+    {
+      "strike": 3820,
+      "callOi": 216,
+      "putOi": 239,
+      "totalOi": 455,
+      "distancePct": 0.04466346521981693,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 34.854945054945055,
+      "deltaExposure": -40777405.898504995,
+      "gammaExposure": -183645.3410834422,
+      "vannaExposure": -43239.311713689036
     },
     {
       "strike": 4440,
       "callOi": 385,
       "putOi": 67,
       "totalOi": 452,
-      "distancePct": 0.22225495027018988,
+      "distancePct": 0.2142161742345516,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2891,54 +2966,54 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 40.969026548672566,
-      "deltaExposure": -22155294.146813676,
-      "gammaExposure": 77360.80249678322,
-      "vannaExposure": 65632.70641233801
+      "deltaExposure": -22005965.303891767,
+      "gammaExposure": 101712.70767639643,
+      "vannaExposure": 83444.9925098275
     },
     {
-      "strike": 3790,
-      "callOi": 131,
-      "putOi": 310,
-      "totalOi": 441,
-      "distancePct": 0.0433212300729774,
+      "strike": 3925,
+      "callOi": 309,
+      "putOi": 138,
+      "totalOi": 447,
+      "distancePct": 0.07337803690779619,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24000000000000002,
+      "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 43.75736961451247,
-      "deltaExposure": -62799215.82943462,
-      "gammaExposure": -2731799.0710373903,
-      "vannaExposure": -524229.4251630149
+      "daysToExpiry": 50.5592841163311,
+      "deltaExposure": -15549143.275426626,
+      "gammaExposure": 2022553.8064797227,
+      "vannaExposure": 632780.2867418682
+    },
+    {
+      "strike": 4030,
+      "callOi": 184,
+      "putOi": 258,
+      "totalOi": 442,
+      "distancePct": 0.10209260859577546,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 36.91628959276018,
+      "deltaExposure": -77643821.29180881,
+      "gammaExposure": -604396.9633614311,
+      "vannaExposure": -251224.14117333217
     },
     {
       "strike": 3610,
       "callOi": 160,
-      "putOi": 278,
-      "totalOi": 438,
-      "distancePct": -0.006229646289327597,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24000000000000002,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 43.15981735159817,
-      "deltaExposure": -13515768.900025304,
-      "gammaExposure": -2005022.2855543878,
-      "vannaExposure": 20597.67597360837
-    },
-    {
-      "strike": 3725,
-      "callOi": 125,
-      "putOi": 311,
-      "totalOi": 436,
-      "distancePct": 0.02542785805325615,
+      "putOi": 279,
+      "totalOi": 439,
+      "distancePct": -0.012765678156141592,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2947,17 +3022,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 50.50917431192661,
-      "deltaExposure": -49741888.48006487,
-      "gammaExposure": -2855033.878628461,
-      "vannaExposure": -349651.05880417617
+      "daysToExpiry": 43.12072892938497,
+      "deltaExposure": -8207422.81952652,
+      "gammaExposure": -2012305.673543826,
+      "vannaExposure": 76084.31278737073
     },
     {
       "strike": 3370,
       "callOi": 2,
-      "putOi": 426,
-      "totalOi": 428,
-      "distancePct": -0.07229748143906758,
+      "putOi": 427,
+      "totalOi": 429,
+      "distancePct": -0.07839898487152276,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -2966,17 +3041,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 33.33177570093458,
-      "deltaExposure": -19897737.777073897,
-      "gammaExposure": -4597067.037725116,
-      "vannaExposure": 1387479.1586535058
+      "daysToExpiry": 33.31468531468531,
+      "deltaExposure": -17150323.562853843,
+      "gammaExposure": -4134982.8469623644,
+      "vannaExposure": 1361135.241938576
+    },
+    {
+      "strike": 4365,
+      "callOi": 352,
+      "putOi": 73,
+      "totalOi": 425,
+      "distancePct": 0.193705765885995,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 34.103529411764704,
+      "deltaExposure": -24810648.696275625,
+      "gammaExposure": 183720.2745995239,
+      "vannaExposure": 137737.96586439264
     },
     {
       "strike": 10000,
       "callOi": 425,
       "putOi": 0,
       "totalOi": 425,
-      "distancePct": 1.7528264645724998,
+      "distancePct": 1.734721113140882,
       "expiryCount": 1,
       "expiryDates": [
         "2026-12-28"
@@ -2985,15 +3079,15 @@
       "volatilitySource": "fallback-median",
       "daysToExpiry": 26,
       "deltaExposure": 0,
-      "gammaExposure": 8.55959963945458e-48,
-      "vannaExposure": 3.618854983339539e-47
+      "gammaExposure": 4.3537372748589937e-47,
+      "vannaExposure": 1.8287165358840483e-46
     },
     {
-      "strike": 4365,
-      "callOi": 351,
-      "putOi": 73,
+      "strike": 3710,
+      "callOi": 51,
+      "putOi": 373,
       "totalOi": 424,
-      "distancePct": 0.20160875178589613,
+      "distancePct": 0.014581532975267228,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3002,36 +3096,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 34.054245283018865,
-      "deltaExposure": -24952477.83207039,
-      "gammaExposure": 140406.00072442304,
-      "vannaExposure": 109189.91210410552
-    },
-    {
-      "strike": 3760,
-      "callOi": 178,
-      "putOi": 244,
-      "totalOi": 422,
-      "distancePct": 0.0350627506792599,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 36.21327014218009,
-      "deltaExposure": -38126167.08543195,
-      "gammaExposure": -1881419.6993524386,
-      "vannaExposure": -270686.7254497441
+      "daysToExpiry": 31.44811320754717,
+      "deltaExposure": -69657679.04111955,
+      "gammaExposure": -6989686.4941775985,
+      "vannaExposure": -485598.58059392916
     },
     {
       "strike": 4590,
       "callOi": 416,
       "putOi": 0,
       "totalOi": 416,
-      "distancePct": 0.2635473472387774,
+      "distancePct": 0.25523699093166485,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3041,16 +3116,35 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 60.36778846153846,
-      "deltaExposure": 1638966.2087186542,
-      "gammaExposure": 400109.83107192756,
-      "vannaExposure": 399065.06613243563
+      "deltaExposure": 1935631.118731256,
+      "gammaExposure": 464766.76533582015,
+      "vannaExposure": 450706.8290062229
     },
     {
-      "strike": 3710,
-      "callOi": 43,
-      "putOi": 371,
-      "totalOi": 414,
-      "distancePct": 0.0212986183563974,
+      "strike": 3685,
+      "callOi": 170,
+      "putOi": 243,
+      "totalOi": 413,
+      "distancePct": 0.007744730192415022,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 41.6271186440678,
+      "deltaExposure": -17092600.81490246,
+      "gammaExposure": -1850167.0407784723,
+      "vannaExposure": -70846.37995922216
+    },
+    {
+      "strike": 3730,
+      "callOi": 156,
+      "putOi": 256,
+      "totalOi": 412,
+      "distancePct": 0.02005097520154899,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3059,17 +3153,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 31.43961352657005,
-      "deltaExposure": -75697055.65971716,
-      "gammaExposure": -6918164.38198593,
-      "vannaExposure": -670533.5396040604
+      "daysToExpiry": 32.87378640776699,
+      "deltaExposure": -33210727.440273844,
+      "gammaExposure": -2264702.64091586,
+      "vannaExposure": -204998.99014835732
     },
     {
-      "strike": 3730,
-      "callOi": 154,
-      "putOi": 251,
+      "strike": 3860,
+      "callOi": 191,
+      "putOi": 214,
       "totalOi": 405,
-      "distancePct": 0.0268042712855424,
+      "distancePct": 0.05560234967238046,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3078,17 +3172,17 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 32.92098765432099,
-      "deltaExposure": -37521549.54238305,
-      "gammaExposure": -2113733.331743713,
-      "vannaExposure": -249234.11773096345
+      "daysToExpiry": 43.67654320987654,
+      "deltaExposure": -39828306.6462975,
+      "gammaExposure": -566189.6034596572,
+      "vannaExposure": -123851.43401512763
     },
     {
       "strike": 4090,
       "callOi": 294,
       "putOi": 110,
       "totalOi": 404,
-      "distancePct": 0.12590602401015238,
+      "distancePct": 0.11850093527462074,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3098,16 +3192,16 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 39.9009900990099,
-      "deltaExposure": -29491370.021994047,
-      "gammaExposure": 792111.640919706,
-      "vannaExposure": 398788.9336251474
+      "deltaExposure": -28062466.397529796,
+      "gammaExposure": 955248.5958213799,
+      "vannaExposure": 454540.65453971253
     },
     {
       "strike": 4210,
       "callOi": 341,
       "putOi": 62,
       "totalOi": 403,
-      "distancePct": 0.1589399415850224,
+      "distancePct": 0.15131758863231132,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3117,35 +3211,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 37.7394540942928,
-      "deltaExposure": -17780097.09055767,
-      "gammaExposure": 773900.0375574019,
-      "vannaExposure": 487780.53771737707
+      "deltaExposure": -17079539.594156105,
+      "gammaExposure": 908316.575587993,
+      "vannaExposure": 547126.0844895523
     },
     {
       "strike": 4520,
-      "callOi": 336,
+      "callOi": 335,
       "putOi": 66,
-      "totalOi": 402,
-      "distancePct": 0.2442775619867699,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24000000000000002,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 45.788557213930346,
-      "deltaExposure": -22686316.319375306,
-      "gammaExposure": 197779.62717645412,
-      "vannaExposure": 183974.25909861646
-    },
-    {
-      "strike": 3220,
-      "callOi": 1,
-      "putOi": 397,
-      "totalOi": 398,
-      "distancePct": -0.11358987840765508,
+      "totalOi": 401,
+      "distancePct": 0.23609394313967866,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3154,17 +3229,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 69.8894472361809,
-      "deltaExposure": -15609093.16593063,
-      "gammaExposure": -2515471.923149771,
-      "vannaExposure": 1203877.091764966
+      "daysToExpiry": 45.765586034912715,
+      "deltaExposure": -22614658.604668345,
+      "gammaExposure": 231903.1921465448,
+      "vannaExposure": 209299.07632155035
     },
     {
       "strike": 4215,
       "callOi": 233,
       "putOi": 164,
       "totalOi": 397,
-      "distancePct": 0.16031635481730863,
+      "distancePct": 0.15268494918888176,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3174,16 +3249,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 55.085642317380355,
-      "deltaExposure": -50529175.94297098,
-      "gammaExposure": 107723.84384627955,
-      "vannaExposure": 64732.34342230353
+      "deltaExposure": -49738511.71390858,
+      "gammaExposure": 146578.37555528968,
+      "vannaExposure": 85021.21583630375
     },
     {
       "strike": 5150,
       "callOi": 397,
       "putOi": 0,
       "totalOi": 397,
-      "distancePct": 0.41770562925483734,
+      "distancePct": 0.40838137326755425,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3193,16 +3268,35 @@
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 40.984886649874056,
-      "deltaExposure": 30746.414806067954,
-      "gammaExposure": 9329.313478679507,
-      "vannaExposure": 13807.448721576988
+      "deltaExposure": 37765.948307867315,
+      "gammaExposure": 11322.93352394124,
+      "vannaExposure": 16445.30681056704
+    },
+    {
+      "strike": 3220,
+      "callOi": 1,
+      "putOi": 394,
+      "totalOi": 395,
+      "distancePct": -0.11941980156863599,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 70.58987341772152,
+      "deltaExposure": -14182582.815963488,
+      "gammaExposure": -2340203.6443927605,
+      "vannaExposure": 1183786.2038486712
     },
     {
       "strike": 5700,
       "callOi": 393,
       "putOi": 0,
       "totalOi": 393,
-      "distancePct": 0.5691110848063249,
+      "distancePct": 0.5587910344903028,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3212,35 +3306,35 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 48.76335877862596,
-      "deltaExposure": 897.5720825693725,
-      "gammaExposure": 334.0290285404035,
-      "vannaExposure": 635.7975054043777
+      "deltaExposure": 1153.7477513745698,
+      "gammaExposure": 425.30685418693855,
+      "vannaExposure": 797.798782048057
     },
     {
       "strike": 3865,
-      "callOi": 278,
+      "callOi": 279,
       "putOi": 112,
-      "totalOi": 390,
-      "distancePct": 0.06396742855727115,
+      "totalOi": 391,
+      "distancePct": 0.0569697102289509,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
         "2027-01-26",
         "2027-02-23"
       ],
-      "impliedVol": 0.24,
+      "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 44.41538461538462,
-      "deltaExposure": -8583363.095941711,
-      "gammaExposure": 2322134.486429143,
-      "vannaExposure": 625941.2510698253
+      "daysToExpiry": 44.368286445012785,
+      "deltaExposure": -4960395.433089822,
+      "gammaExposure": 2546768.3000483774,
+      "vannaExposure": 616136.8001144226
     },
     {
       "strike": 5175,
       "callOi": 389,
       "putOi": 0,
       "totalOi": 389,
-      "distancePct": 0.4245876954162686,
+      "distancePct": 0.41521817605040645,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3250,54 +3344,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 37.16966580976864,
-      "deltaExposure": 6604.1408596946585,
-      "gammaExposure": 2528.3338780311124,
-      "vannaExposure": 3779.5319834428656
-    },
-    {
-      "strike": 4030,
-      "callOi": 129,
-      "putOi": 258,
-      "totalOi": 387,
-      "distancePct": 0.1093890652227174,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 38.46770025839793,
-      "deltaExposure": -80480558.45711683,
-      "gammaExposure": -878193.5839056456,
-      "vannaExposure": -388472.62080876634
-    },
-    {
-      "strike": 3660,
-      "callOi": 114,
-      "putOi": 270,
-      "totalOi": 384,
-      "distancePct": 0.007534486033534901,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 38.145833333333336,
-      "deltaExposure": -31857102.475622796,
-      "gammaExposure": -3057545.701926943,
-      "vannaExposure": -131826.93945887912
+      "deltaExposure": 8548.53541062384,
+      "gammaExposure": 3241.533564888767,
+      "vannaExposure": 4756.05049449063
     },
     {
       "strike": 4165,
       "callOi": 178,
       "putOi": 205,
       "totalOi": 383,
-      "distancePct": 0.14655222249444613,
+      "distancePct": 0.13901134362317735,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3307,16 +3363,35 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 49.97127937336815,
-      "deltaExposure": -64951497.38194792,
-      "gammaExposure": -113542.23898642615,
-      "vannaExposure": -69674.19597407503
+      "deltaExposure": -64117080.77427672,
+      "gammaExposure": -121221.52925401868,
+      "vannaExposure": -70949.01118099605
+    },
+    {
+      "strike": 4035,
+      "callOi": 146,
+      "putOi": 234,
+      "totalOi": 380,
+      "distancePct": 0.1034599691523459,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 60.69736842105263,
+      "deltaExposure": -63038694.91357442,
+      "gammaExposure": -945677.3768514125,
+      "vannaExposure": -424550.46712246176
     },
     {
       "strike": 5900,
       "callOi": 380,
       "putOi": 0,
       "totalOi": 380,
-      "distancePct": 0.6241676140977749,
+      "distancePct": 0.6134854567531204,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3326,16 +3401,16 @@
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 39.48684210526316,
-      "deltaExposure": 347.8271534210021,
-      "gammaExposure": 133.97861653668485,
-      "vannaExposure": 274.3907755399426
+      "deltaExposure": 450.8082677608412,
+      "gammaExposure": 171.5436697082907,
+      "vannaExposure": 346.6063327326504
     },
     {
       "strike": 5190,
       "callOi": 377,
       "putOi": 0,
       "totalOi": 377,
-      "distancePct": 0.42871693511312736,
+      "distancePct": 0.4193202577201178,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3345,34 +3420,16 @@
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 81.11405835543766,
-      "deltaExposure": 144618.11115355405,
-      "gammaExposure": 42202.71926210514,
-      "vannaExposure": 63888.574810796825
-    },
-    {
-      "strike": 3040,
-      "callOi": 0,
-      "putOi": 370,
-      "totalOi": 370,
-      "distancePct": -0.1631407547699601,
-      "expiryCount": 2,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 50.21891891891892,
-      "deltaExposure": -2854742.5704802074,
-      "gammaExposure": -728643.382734311,
-      "vannaExposure": 527788.1752753417
+      "deltaExposure": 176217.14847588842,
+      "gammaExposure": 50599.70064994743,
+      "vannaExposure": 75209.08067411385
     },
     {
       "strike": 5725,
       "callOi": 370,
       "putOi": 0,
       "totalOi": 370,
-      "distancePct": 0.575993150967756,
+      "distancePct": 0.5656278372731549,
       "expiryCount": 2,
       "expiryDates": [
         "2026-12-28",
@@ -3381,35 +3438,34 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 51.31621621621622,
-      "deltaExposure": 77.32872785370984,
-      "gammaExposure": 41.67882396051424,
-      "vannaExposure": 79.7498891163249
+      "deltaExposure": 110.8617099429012,
+      "gammaExposure": 58.94591150707702,
+      "vannaExposure": 111.16870835666742
     },
     {
-      "strike": 4035,
-      "callOi": 135,
-      "putOi": 234,
+      "strike": 3040,
+      "callOi": 0,
+      "putOi": 369,
       "totalOi": 369,
-      "distancePct": 0.11076547845500365,
-      "expiryCount": 3,
+      "distancePct": -0.16864478160517188,
+      "expiryCount": 2,
       "expiryDates": [
         "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
+        "2027-01-26"
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 61.73170731707317,
-      "deltaExposure": -64923105.894199654,
-      "gammaExposure": -1020985.3801202433,
-      "vannaExposure": -482649.17422613327
+      "daysToExpiry": 50.205962059620596,
+      "deltaExposure": -2415524.3192783617,
+      "gammaExposure": -631601.5419180329,
+      "vannaExposure": 474832.72394677444
     },
     {
       "strike": 3590,
-      "callOi": 144,
+      "callOi": 143,
       "putOi": 220,
-      "totalOi": 364,
-      "distancePct": -0.011735299218472597,
+      "totalOi": 363,
+      "distancePct": -0.018235120382423357,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3418,17 +3474,17 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 47.04945054945055,
-      "deltaExposure": -3995878.8353747358,
-      "gammaExposure": -1491651.8950914084,
-      "vannaExposure": 56524.4347094078
+      "daysToExpiry": 47.027548209366394,
+      "deltaExposure": -87407.49873835291,
+      "gammaExposure": -1480469.9684566376,
+      "vannaExposure": 96658.16982907814
     },
     {
       "strike": 3935,
-      "callOi": 70,
-      "putOi": 293,
+      "callOi": 71,
+      "putOi": 292,
       "totalOi": 363,
-      "distancePct": 0.08323721380927865,
+      "distancePct": 0.07611275802093707,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3437,17 +3493,36 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 66.59228650137742,
-      "deltaExposure": -76661712.51600984,
-      "gammaExposure": -2289593.8280646577,
-      "vannaExposure": -824206.6773745122
+      "daysToExpiry": 66.67217630853995,
+      "deltaExposure": -74168820.2462957,
+      "gammaExposure": -2364796.390102192,
+      "vannaExposure": -786593.8556107671
+    },
+    {
+      "strike": 4070,
+      "callOi": 280,
+      "putOi": 82,
+      "totalOi": 362,
+      "distancePct": 0.11303149304833898,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 42.99171270718232,
+      "deltaExposure": -16944080.034530543,
+      "gammaExposure": 1488418.1603295696,
+      "vannaExposure": 688389.9384404032
     },
     {
       "strike": 4465,
       "callOi": 343,
       "putOi": 19,
       "totalOi": 362,
-      "distancePct": 0.22913701643162113,
+      "distancePct": 0.2210529770174038,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3457,35 +3532,34 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 64.15745856353591,
-      "deltaExposure": -3384994.2790537444,
-      "gammaExposure": 635354.9771362797,
-      "vannaExposure": 562962.1592730584
+      "deltaExposure": -2930117.1122400872,
+      "gammaExposure": 711521.5229058615,
+      "vannaExposure": 610810.3226348971
     },
     {
-      "strike": 4070,
-      "callOi": 279,
-      "putOi": 82,
-      "totalOi": 361,
-      "distancePct": 0.12040037108100739,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 42.72299168975069,
-      "deltaExposure": -18569517.94147527,
-      "gammaExposure": 1321000.9238079004,
-      "vannaExposure": 647395.719775748
-    },
-    {
-      "strike": 3685,
-      "callOi": 141,
-      "putOi": 218,
+      "strike": 3140,
+      "callOi": 1,
+      "putOi": 358,
       "totalOi": 359,
-      "distancePct": 0.014416552194966152,
+      "distancePct": -0.14129757047376304,
+      "expiryCount": 2,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 45.22562674094708,
+      "deltaExposure": -3993550.0991472616,
+      "gammaExposure": -1048763.3254645728,
+      "vannaExposure": 648118.5827420148
+    },
+    {
+      "strike": 4620,
+      "callOi": 338,
+      "putOi": 21,
+      "totalOi": 359,
+      "distancePct": 0.2634411542710875,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3494,17 +3568,36 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 40.66573816155989,
-      "deltaExposure": -21889035.06023896,
-      "gammaExposure": -1862898.0839766208,
-      "vannaExposure": -123362.10201824707
+      "daysToExpiry": 40.32869080779944,
+      "deltaExposure": -7137877.487570028,
+      "gammaExposure": 143095.07529767894,
+      "vannaExposure": 142251.738492571
+    },
+    {
+      "strike": 3515,
+      "callOi": 288,
+      "putOi": 69,
+      "totalOi": 357,
+      "distancePct": -0.03874552873097997,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24000000000000002,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 72.60504201680672,
+      "deltaExposure": 61652346.3260894,
+      "gammaExposure": 2477801.317818079,
+      "vannaExposure": -336213.6442913562
     },
     {
       "strike": 3830,
       "callOi": 110,
       "putOi": 247,
       "totalOi": 357,
-      "distancePct": 0.0543325359312674,
+      "distancePct": 0.04739818633295781,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3514,73 +3607,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 57.812324929971986,
-      "deltaExposure": -51645597.232465565,
-      "gammaExposure": -1672937.0518835632,
-      "vannaExposure": -408934.88083157263
-    },
-    {
-      "strike": 3925,
-      "callOi": 217,
-      "putOi": 138,
-      "totalOi": 355,
-      "distancePct": 0.08048438734470614,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 48.81408450704225,
-      "deltaExposure": -25527824.702325836,
-      "gammaExposure": 884920.5409551839,
-      "vannaExposure": 301060.02394113125
-    },
-    {
-      "strike": 3515,
-      "callOi": 288,
-      "putOi": 66,
-      "totalOi": 354,
-      "distancePct": -0.03238149770276635,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24000000000000002,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 72.7542372881356,
-      "deltaExposure": 58590332.37968066,
-      "gammaExposure": 2554078.15962867,
-      "vannaExposure": -276771.17925241496
-    },
-    {
-      "strike": 4620,
-      "callOi": 332,
-      "putOi": 21,
-      "totalOi": 353,
-      "distancePct": 0.27180582663249486,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 40.079320113314445,
-      "deltaExposure": -7190183.574501265,
-      "gammaExposure": 116231.34440678135,
-      "vannaExposure": 118769.52301101692
+      "deltaExposure": -48681292.95073712,
+      "gammaExposure": -1747275.934212701,
+      "vannaExposure": -378582.59133149474
     },
     {
       "strike": 3585,
       "callOi": 44,
-      "putOi": 308,
-      "totalOi": 352,
-      "distancePct": -0.013111712450758846,
+      "putOi": 310,
+      "totalOi": 354,
+      "distancePct": -0.019602480938993798,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3589,35 +3625,93 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 35.99431818181818,
-      "deltaExposure": -36400404.06251217,
-      "gammaExposure": -5300455.740347755,
-      "vannaExposure": 234395.91840888862
+      "daysToExpiry": 35.93785310734463,
+      "deltaExposure": -32264890.938014522,
+      "gammaExposure": -5233090.366276899,
+      "vannaExposure": 375210.1031346723
     },
     {
-      "strike": 3140,
-      "callOi": 1,
-      "putOi": 348,
-      "totalOi": 349,
-      "distancePct": -0.1356124901242351,
-      "expiryCount": 2,
+      "strike": 4095,
+      "callOi": 235,
+      "putOi": 115,
+      "totalOi": 350,
+      "distancePct": 0.11986829583119119,
+      "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
-        "2027-01-26"
+        "2027-01-26",
+        "2027-02-23"
       ],
-      "impliedVol": 0.23999999999999996,
+      "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 45.77650429799427,
-      "deltaExposure": -4667483.588729886,
-      "gammaExposure": -1177222.536803072,
-      "vannaExposure": 695190.1487928461
+      "daysToExpiry": 54.348571428571425,
+      "deltaExposure": -27594308.222351372,
+      "gammaExposure": 930208.3767466944,
+      "vannaExposure": 462374.3704035022
     },
     {
       "strike": 4060,
-      "callOi": 216,
+      "callOi": 217,
       "putOi": 132,
-      "totalOi": 348,
-      "distancePct": 0.1176475446164349,
+      "totalOi": 349,
+      "distancePct": 0.1102967719351981,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 42.277936962750715,
+      "deltaExposure": -35309416.47162116,
+      "gammaExposure": 635425.7540663998,
+      "vannaExposure": 287792.00234784896
+    },
+    {
+      "strike": 4845,
+      "callOi": 346,
+      "putOi": 3,
+      "totalOi": 349,
+      "distancePct": 0.3249723793167573,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 29.555873925501434,
+      "deltaExposure": -1055353.647633563,
+      "gammaExposure": 9438.92809601299,
+      "vannaExposure": 11271.501690739837
+    },
+    {
+      "strike": 3905,
+      "callOi": 196,
+      "putOi": 150,
+      "totalOi": 346,
+      "distancePct": 0.06790859468151443,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 40.283236994219656,
+      "deltaExposure": -28798499.84374719,
+      "gammaExposure": 680778.8759591698,
+      "vannaExposure": 188898.88904230128
+    },
+    {
+      "strike": 4290,
+      "callOi": 336,
+      "putOi": 10,
+      "totalOi": 346,
+      "distancePct": 0.1731953575374384,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3626,36 +3720,17 @@
       ],
       "impliedVol": 0.24000000000000002,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 42.32471264367816,
-      "deltaExposure": -36702896.74494626,
-      "gammaExposure": 561312.4217069078,
-      "vannaExposure": 269945.95338740404
+      "daysToExpiry": 54.54913294797688,
+      "deltaExposure": 2417726.5865957555,
+      "gammaExposure": 1098181.1355126454,
+      "vannaExposure": 755542.7308226845
     },
     {
-      "strike": 4845,
-      "callOi": 345,
-      "putOi": 3,
-      "totalOi": 348,
-      "distancePct": 0.33374442208537614,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 29.482758620689655,
-      "deltaExposure": -1055127.4045207489,
-      "gammaExposure": 7594.056650186716,
-      "vannaExposure": 9280.417374865017
-    },
-    {
-      "strike": 4290,
-      "callOi": 335,
-      "putOi": 10,
+      "strike": 4025,
+      "callOi": 166,
+      "putOi": 179,
       "totalOi": 345,
-      "distancePct": 0.18096255330160238,
+      "distancePct": 0.10072524803920502,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3664,17 +3739,17 @@
       ],
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 54.54782608695652,
-      "deltaExposure": 1675090.3497624686,
-      "gammaExposure": 973460.6582165821,
-      "vannaExposure": 696839.4304784436
+      "daysToExpiry": 37,
+      "deltaExposure": -51918726.339366615,
+      "gammaExposure": -170152.74750186317,
+      "vannaExposure": -72547.02921489757
     },
     {
       "strike": 4420,
       "callOi": 324,
       "putOi": 21,
       "totalOi": 345,
-      "distancePct": 0.2167492973410449,
+      "distancePct": 0.20874673200826985,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3684,16 +3759,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 31.884057971014492,
-      "deltaExposure": -6847508.406912874,
-      "gammaExposure": 113683.12822915635,
-      "vannaExposure": 94630.46873978726
+      "deltaExposure": -6757504.967908481,
+      "gammaExposure": 143816.13152323803,
+      "vannaExposure": 115653.59695806568
     },
     {
       "strike": 5105,
       "callOi": 345,
       "putOi": 0,
       "totalOi": 345,
-      "distancePct": 0.4053179101642611,
+      "distancePct": 0.3960751282584203,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3703,35 +3778,16 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 53.37101449275362,
-      "deltaExposure": 24110.423074217488,
-      "gammaExposure": 9029.102215217234,
-      "vannaExposure": 12982.505935022973
-    },
-    {
-      "strike": 2750,
-      "callOi": 0,
-      "putOi": 344,
-      "totalOi": 344,
-      "distancePct": -0.24297272224256258,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24000000000000002,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 57.241279069767444,
-      "deltaExposure": -304737.3371678595,
-      "gammaExposure": -83400.38184102632,
-      "vannaExposure": 94706.21507660116
+      "deltaExposure": 31032.31129179035,
+      "gammaExposure": 11493.270035667378,
+      "vannaExposure": 16208.085937149928
     },
     {
       "strike": 3740,
-      "callOi": 251,
-      "putOi": 93,
+      "callOi": 253,
+      "putOi": 91,
       "totalOi": 344,
-      "distancePct": 0.029557097750114898,
+      "distancePct": 0.022785696314689872,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3740,17 +3796,55 @@
       ],
       "impliedVol": 0.23999999999999996,
       "volatilitySource": "fallback-median",
-      "daysToExpiry": 37.73546511627907,
-      "deltaExposure": 10925692.08952207,
-      "gammaExposure": 3036093.184994784,
-      "vannaExposure": 399628.0399176414
+      "daysToExpiry": 37.651162790697676,
+      "deltaExposure": 16011983.928165566,
+      "gammaExposure": 3239845.3717488213,
+      "vannaExposure": 337312.85813721974
+    },
+    {
+      "strike": 4080,
+      "callOi": 182,
+      "putOi": 162,
+      "totalOi": 344,
+      "distancePct": 0.11576621416147986,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.23999999999999996,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 37.92151162790697,
+      "deltaExposure": -49053388.12982579,
+      "gammaExposure": 105673.09162195564,
+      "vannaExposure": 49932.37829602076
+    },
+    {
+      "strike": 2750,
+      "callOi": 0,
+      "putOi": 343,
+      "totalOi": 343,
+      "distancePct": -0.24795169388625746,
+      "expiryCount": 3,
+      "expiryDates": [
+        "2026-12-28",
+        "2027-01-26",
+        "2027-02-23"
+      ],
+      "impliedVol": 0.24,
+      "volatilitySource": "fallback-median",
+      "daysToExpiry": 57.332361516034986,
+      "deltaExposure": -255762.41687938126,
+      "gammaExposure": -70927.31312160069,
+      "vannaExposure": 82481.79584026267
     },
     {
       "strike": 4615,
       "callOi": 340,
       "putOi": 2,
       "totalOi": 342,
-      "distancePct": 0.27042941340020865,
+      "distancePct": 0.26207379371451706,
       "expiryCount": 3,
       "expiryDates": [
         "2026-12-28",
@@ -3760,104 +3854,9 @@
       "impliedVol": 0.24,
       "volatilitySource": "fallback-median",
       "daysToExpiry": 61.771929824561404,
-      "deltaExposure": 574929.5753361491,
-      "gammaExposure": 309110.51085004874,
-      "vannaExposure": 315612.40974493313
-    },
-    {
-      "strike": 4270,
-      "callOi": 184,
-      "putOi": 156,
-      "totalOi": 340,
-      "distancePct": 0.1754569003724574,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 43.70294117647059,
-      "deltaExposure": -52573685.60144459,
-      "gammaExposure": 70190.07347661619,
-      "vannaExposure": 48467.83305320936
-    },
-    {
-      "strike": 4770,
-      "callOi": 338,
-      "putOi": 0,
-      "totalOi": 338,
-      "distancePct": 0.31309822360108236,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24000000000000002,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 54.0414201183432,
-      "deltaExposure": 376291.0851897135,
-      "gammaExposure": 103489.48537592098,
-      "vannaExposure": 119815.37453914544
-    },
-    {
-      "strike": 3440,
-      "callOi": 8,
-      "putOi": 329,
-      "totalOi": 337,
-      "distancePct": -0.053027696187060096,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 35.37388724035608,
-      "deltaExposure": -23044328.173942935,
-      "gammaExposure": -4627403.051891664,
-      "vannaExposure": 998122.5935332321
-    },
-    {
-      "strike": 4095,
-      "callOi": 222,
-      "putOi": 115,
-      "totalOi": 337,
-      "distancePct": 0.12728243724243865,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.24,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 54.323442136498514,
-      "deltaExposure": -29455615.63405898,
-      "gammaExposure": 771025.6537037366,
-      "vannaExposure": 405287.2548683741
-    },
-    {
-      "strike": 3470,
-      "callOi": 12,
-      "putOi": 323,
-      "totalOi": 335,
-      "distancePct": -0.044769216793342594,
-      "expiryCount": 3,
-      "expiryDates": [
-        "2026-12-28",
-        "2027-01-26",
-        "2027-02-23"
-      ],
-      "impliedVol": 0.23999999999999996,
-      "volatilitySource": "fallback-median",
-      "daysToExpiry": 30.576119402985075,
-      "deltaExposure": -24486632.505382773,
-      "gammaExposure": -5126012.0851732865,
-      "vannaExposure": 928114.9954360417
+      "deltaExposure": 800145.8502063846,
+      "gammaExposure": 357896.16328650375,
+      "vannaExposure": 355532.9082458202
     }
   ]
 }
